@@ -188,4 +188,21 @@ function observe(){if(observer)observer.disconnect();paint();if(!('IntersectionO
 const prev=poster;poster=function(x){const h=prev(x);return x.type==='Series'&&!x.poster?h.replace('class="cover art34"','data-art37="'+esc(x.id)+'" class="cover art34"'):h};
 const old=render;render=function(){old();observe()};['q','ft','fy','fs','fk'].forEach(i=>$(i).oninput=render);render();
 })();
+
+/* Artwork detail presentation: use only validated TMDB image URLs. */
+(function(){
+ const prior=card;
+ const valid=u=>typeof u==='string'&&/^https:\/\/image\.tmdb\.org\/t\/p\/[a-z0-9]+\/[a-zA-Z0-9_.-]+$/.test(u);
+ card=function(x){
+  const h=prior(x);
+  if(!valid(x.poster)&&!valid(x.backdrop))return h;
+  const art='<figure class="cinema39">'+(valid(x.backdrop)?'<img class="scene39" loading="lazy" alt="Promotional backdrop" src="'+esc(x.backdrop)+'">':'')+'<div class="artrow39">'+(valid(x.poster)?'<img loading="lazy" alt="Poster for '+esc(x.t)+'" src="'+esc(x.poster)+'">':'')+'<div><strong>'+esc(x.t)+'</strong><p class="meta">'+(x.artworkScope==='season'?'Season-specific poster':'Title-level artwork; may differ from upcoming season')+' · TMDB</p>'+(x.tmdbId&&/^(movie|tv)$/.test(x.tmdbType)&&/^\d+$/.test(String(x.tmdbId))?'<a href="https://www.themoviedb.org/'+x.tmdbType+'/'+x.tmdbId+'" target="_blank" rel="noopener">View TMDB details and trailers</a>':'')+'</div></div></figure>';
+  return h.replace('<div class="dtl">','<div class="dtl">'+art);
+ };
+ const st=document.createElement('style');
+ st.textContent='.cinema39{margin:0 0 14px;border-radius:14px;border:1px solid var(--line);overflow:hidden;background:var(--card)}.scene39{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.artrow39{display:flex;align-items:center;gap:14px;padding:14px}.artrow39 img{width:84px;aspect-ratio:2/3;object-fit:cover;border-radius:8px}.artrow39 a{font-size:12px}.artrow39 p{margin:6px 0}';
+ document.head.appendChild(st);
+ const note=document.getElementById('artnote34');
+ if(note)note.innerHTML='Artwork from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a> and <a href="https://www.tvmaze.com/" target="_blank" rel="noopener">TVmaze</a>. Title-level images may not represent upcoming seasons. PLACEHOLDER cards are not official artwork.';
+})();
 </script><footer style="font-size:12px;color:var(--mut);padding:16px 0 20px">This product uses the <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB API</a> but is not endorsed or certified by TMDB. Artwork may represent a title rather than its upcoming season.</footer></body></html>
