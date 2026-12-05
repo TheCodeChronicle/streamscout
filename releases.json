@@ -8151,6 +8151,46 @@
       "v": "2026-12-05",
       "added": "2026-12-05",
       "stage": "Renewed"
+    },
+    {
+      "id": "ss-prime-call-me-bae-s2",
+      "t": "Call Me Bae",
+      "s": "Prime Video",
+      "d": "2026-12-17",
+      "dp": "exact",
+      "type": "Series",
+      "genre": "Comedy drama",
+      "kind": "Returning",
+      "season": "Season 2",
+      "syn": "Bella Chowdhary navigates relationships and her journalism career.",
+      "status": "Reported",
+      "src": "Binged / Pinkvilla",
+      "url": "https://www.binged.com/hindi-ott/amazon-prime-video-set-to-end-2026-with-a-bang-with-two-big-series/",
+      "cast": [
+        "Ananya Panday",
+        "Shruti Haasan"
+      ],
+      "regionSource": "https://www.pinkvilla.com/tv/call-me-bae-season-2-release-date-out-when-and-where-to-watch-ananya-panday-back-as-bae-1406487",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "ss-netflix-love-scam-aur-dhokha",
+      "t": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+      "s": "Netflix",
+      "d": "2026-12-18",
+      "dp": "exact",
+      "type": "Documentary",
+      "genre": "True crime",
+      "kind": "New",
+      "season": "",
+      "syn": "A documentary examining allegations of financial fraud involving Sukesh Chandrashekhar.",
+      "status": "Confirmed",
+      "src": "Netflix press / Binged",
+      "url": "https://about.netflix.com/en/news/love-lies-and-an-alleged-inr200-cr-scam-netflix-unveils-a-gripping-documentary-on-the-sukesh-chandrashekhar-story",
+      "regionSource": "https://filmcalendar.app/us/film/1852796-love-scam-aur-dhokha-the-sukesh-chandrashekhar-story",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
     }
   ]
 }
