@@ -134,6 +134,47 @@ def main():
         except PermissionError:
             print("Artwork stopped: authorization rejected.")
             break
+    # Independent TVmaze fallback. Only use exact title and matching network.
+    def maze(path):
+        req=urllib.request.Request("https://api.tvmaze.com/"+path,headers={"User-Agent":"StreamScout/3.8 artwork","Accept":"application/json"})
+        try:
+            with urllib.request.urlopen(req,timeout=10) as response: return json.load(response)
+        except (OSError,ValueError): return None
+    def maze_image(value):
+        return value if isinstance(value,str) and re.fullmatch(r"https://static\.tvmaze\.com/uploads/images/[A-Za-z0-9_./-]+",value) else None
+    def service(value):
+        v=norm(value)
+        return {"hbomax":"max","amazonprimevideo":"primevideo","amazon":"primevideo","appletv":"appletvplus","disney":"disneyplus"}.get(v,v)
+    maze_count=0
+    for x in db["titles"]:
+        if x.get("poster") or x.get("type") not in ("Series","Documentary"): continue
+        rows=maze("search/shows?"+urllib.parse.urlencode({"q":x["t"]})) or []
+        matches=[]
+        for row in rows:
+            y=row.get("show",{})
+            if norm(y.get("name"))!=norm(x["t"]): continue
+            networks=[service((y.get(k) or {}).get("name")) for k in ("network","webChannel")]
+            if service(x.get("s")) not in networks or not date_ok(x,"tv",{"first_air_date":y.get("premiered")}): continue
+            matches.append(y)
+        if len(matches)==1:
+            y=matches[0]
+            art=y.get("image") or {}
+            poster=maze_image(art.get("original")) or maze_image(art.get("medium"))
+            scope="title"
+            n=re.search(r"Season\s+(\d+)",x.get("season",""),re.I)
+            if n:
+                for season in maze("shows/"+str(y["id"])+"/seasons") or []:
+                    if season.get("number")!=int(n.group(1)): continue
+                    art=season.get("image") or {}
+                    specific=maze_image(art.get("original")) or maze_image(art.get("medium"))
+                    if specific: poster=specific; scope="season"
+            if poster:
+                x.update(poster=poster,artworkSource="TVmaze",artworkScope=scope,tvmazeUrl=y.get("url"))
+                maze_count+=1
+                season_count+=int(scope=="season")
+        time.sleep(.3)
+    unmatched=[u for u in unmatched if not any(x["id"]==u["id"] and x.get("poster") for x in db["titles"])]
+    print("TVmaze fallback matched:",maze_count)
     report={"total":len(db["titles"]),"matched":sum(bool(x.get("poster")) for x in db["titles"]),"season_specific":season_count,"unmatched":unmatched}
     Path("artwork-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     temp=p.with_suffix(".tmp")
