@@ -205,10 +205,10 @@
       "kind": "New",
       "season": "",
       "syn": "Live from the Peacock Theater in Los Angeles: honors the year’s top games, studios and talent, with world-premiere game announcements and musical performances. Starts 7:30 p.m. ET.",
-      "status": "Reported",
-      "src": "What’s On Disney Plus",
-      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
-      "v": "2026-11-30"
+      "status": "Confirmed",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
+      "v": "2026-12-05"
     },
     {
       "id": "dp-bluey-cook",
@@ -237,10 +237,10 @@
       "kind": "Returning",
       "season": "Season 5",
       "syn": "Synopsis not yet released.",
-      "status": "Reported",
-      "src": "What’s On Disney Plus",
-      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
-      "v": "2026-11-30"
+      "status": "Confirmed",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
+      "v": "2026-12-05"
     },
     {
       "id": "dp-dunk-halls",
@@ -268,11 +268,11 @@
       "genre": "Nature",
       "kind": "New",
       "season": "Season 1",
-      "syn": "Synopsis not yet released.",
-      "status": "Reported",
-      "src": "What’s On Disney Plus",
-      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
-      "v": "2026-11-30"
+      "syn": "Nature series premiering on Disney+ and Hulu at 9 p.m. ET.",
+      "status": "Confirmed",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
+      "v": "2026-12-05"
     },
     {
       "id": "dp-lilas",
@@ -285,10 +285,10 @@
       "kind": "New",
       "season": "Season 1",
       "syn": "Synopsis not yet released.",
-      "status": "Reported",
-      "src": "What’s On Disney Plus",
-      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
-      "v": "2026-11-30"
+      "status": "Confirmed",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
+      "v": "2026-12-05"
     },
     {
       "id": "dp-portraits",
@@ -5853,20 +5853,23 @@
     },
     {
       "id": "ss-hulu-new-year-s-rockin-eve",
-      "t": "New Year’s Rockin’ Eve",
-      "s": "Hulu",
+      "t": "Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest 2027",
+      "s": "Disney+",
       "d": "2026-12-31",
       "dp": "exact",
       "type": "Special",
       "genre": "Music",
       "kind": "New",
       "season": "",
-      "syn": "Annual New Year’s Eve celebration.",
-      "status": "Reported",
-      "src": "TV Insider",
-      "url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
+      "syn": "Annual New Year’s Eve celebration, live on Disney+ at 8 p.m. ET.",
+      "status": "Confirmed",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "v": "2026-12-05",
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "history": [
+        "2026-12-05: platform corrected from Hulu to Disney+ per official December schedule"
+      ]
     },
     {
       "id": "ss-hbomax-tapping-into-christmas",
@@ -8353,9 +8356,9 @@
       "kind": "New",
       "season": "Season 1",
       "syn": "Synopsis not yet released.",
-      "status": "Reported",
-      "src": "What's On Disney Plus",
-      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
+      "status": "Confirmed",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "v": "2026-12-05",
       "added": "2026-12-05"
     },
@@ -8370,9 +8373,9 @@
       "kind": "New",
       "season": "",
       "syn": "Synopsis not yet released.",
-      "status": "Reported",
-      "src": "What's On Disney Plus",
-      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
+      "status": "Confirmed",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "v": "2026-12-05",
       "added": "2026-12-05"
     },
@@ -8403,10 +8406,10 @@
       "genre": "Music",
       "kind": "New",
       "season": "",
-      "syn": "Synopsis not yet released.",
+      "syn": "Annual Disney Parks holiday parade special, available on Disney+ and Hulu.",
       "status": "Confirmed",
-      "src": "Hulu official guide",
-      "url": "https://www.hulu.com/guides/what-to-watch-on-hulu",
+      "src": "Disney+ official December schedule",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026",
       "v": "2026-12-05",
       "added": "2026-12-05"
     },
