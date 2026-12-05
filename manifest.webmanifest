@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "StreamScout Pro",
+  "short_name": "StreamScout",
+  "description": "Discover upcoming US streaming releases",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090c13",
+  "theme_color": "#101723",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
