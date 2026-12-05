@@ -8191,6 +8191,51 @@
       "regionSource": "https://filmcalendar.app/us/film/1852796-love-scam-aur-dhokha-the-sukesh-chandrashekhar-story",
       "v": "2026-12-05",
       "added": "2026-12-05"
+    },
+    {
+      "id": "ss-prime-blame-it-on-rome",
+      "t": "Blame It on Rome",
+      "cast": [
+        "Gabrielle Union",
+        "Michele Morrone"
+      ],
+      "syn": "A New York art executive stays in Rome after a personal and professional setback.",
+      "stage": "Completed",
+      "s": "Prime Video",
+      "d": "2027",
+      "dp": "year",
+      "type": "Movie",
+      "genre": "Romance",
+      "kind": "New",
+      "season": "",
+      "status": "Reported",
+      "src": "Movie Insider",
+      "url": "https://www.movieinsider.com/new-on/prime-video",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "ss-prime-goodbye-girl",
+      "t": "Goodbye Girl",
+      "cast": [
+        "Kiernan Shipka",
+        "Cole Sprouse",
+        "Zosia Mamet"
+      ],
+      "syn": "A woman hired to end relationships for other people develops feelings for one of her clients' partners.",
+      "stage": "Production",
+      "s": "Prime Video",
+      "d": "2027",
+      "dp": "year",
+      "type": "Movie",
+      "genre": "Romance",
+      "kind": "New",
+      "season": "",
+      "status": "Reported",
+      "src": "Movie Insider",
+      "url": "https://www.movieinsider.com/new-on/prime-video",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
     }
   ]
 }
