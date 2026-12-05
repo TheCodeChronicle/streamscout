@@ -8480,6 +8480,66 @@
       "url": "https://comicbook.com/movies/news/heres-everything-coming-to-peacock-in-december-2026/",
       "v": "2026-12-05",
       "added": "2026-12-05"
+    },
+    {
+      "t": "Aquamarine: The Series",
+      "d": "",
+      "genre": "Fantasy",
+      "syn": "A new generation discovers a connection to the mermaid world.",
+      "url": "https://abcnews.com/amp/GMA/Culture/emma-roberts-reprise-aquamarine-role-new-tv-series/story?id=138416754",
+      "src": "ABC News",
+      "cast": [
+        "Emma Roberts",
+        "Jake McDorman"
+      ],
+      "stage": "Greenlit",
+      "id": "ss-disney-aquamarinetheseries",
+      "s": "Disney+",
+      "dp": "",
+      "type": "Series",
+      "kind": "New",
+      "season": "Season 1",
+      "status": "Confirmed",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
+    },
+    {
+      "t": "Cars: Lightning Racers",
+      "d": "2027",
+      "genre": "Animation",
+      "syn": "Lightning McQueen and Mater return for new adventures in Radiator Springs.",
+      "url": "https://www.disneyplus.com/explore/articles/d23-2026",
+      "src": "Disney+",
+      "cast": [
+        "Owen Wilson",
+        "Larry the Cable Guy"
+      ],
+      "id": "ss-disney-carslightningracers",
+      "s": "Disney+",
+      "dp": "year",
+      "type": "Series",
+      "kind": "New",
+      "season": "Season 1",
+      "status": "Confirmed",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
+    },
+    {
+      "t": "Marvel’s Avengers: Mightiest Friends",
+      "d": "2027",
+      "genre": "Animation",
+      "syn": "An animated preschool series featuring Marvel heroes.",
+      "url": "https://www.detpress.com/disneykidsandfamily/pressrelease/disney-jr-the-powerhouse-brand-behind-streamings-top-preschool-series-unveils-new-slate-at-disney-jr-lets-play-event/",
+      "src": "Disney press",
+      "id": "ss-disney-marvelsavengersmightiestfriends",
+      "s": "Disney+",
+      "dp": "year",
+      "type": "Series",
+      "kind": "New",
+      "season": "Season 1",
+      "status": "Confirmed",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
     }
   ]
 }
