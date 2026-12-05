@@ -8321,6 +8321,57 @@
       "syn": "Synopsis not yet released.",
       "v": "2026-12-05",
       "added": "2026-12-05"
+    },
+    {
+      "id": "ss-disney-asiaartistawards2026",
+      "t": "Asia Artist Awards 2026",
+      "s": "Disney+",
+      "d": "2026-12-05",
+      "dp": "exact",
+      "type": "Special",
+      "genre": "Awards",
+      "kind": "New",
+      "season": "",
+      "syn": "Synopsis not yet released.",
+      "status": "Reported",
+      "src": "What's On Disney Plus",
+      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "ss-disney-disneytwistedwonderlandtheanimationepisodeofsavanaclaw",
+      "t": "Disney Twisted-Wonderland: The Animation – Episode of Savanaclaw",
+      "s": "Disney+",
+      "d": "2026-12-23",
+      "dp": "exact",
+      "type": "Series",
+      "genre": "Anime fantasy",
+      "kind": "New",
+      "season": "Season 1",
+      "syn": "Synopsis not yet released.",
+      "status": "Reported",
+      "src": "What's On Disney Plus",
+      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "ss-disney-theyear2026",
+      "t": "The Year: 2026",
+      "s": "Disney+",
+      "d": "2026-12-31",
+      "dp": "exact",
+      "type": "Special",
+      "genre": "Year in review",
+      "kind": "New",
+      "season": "",
+      "syn": "Synopsis not yet released.",
+      "status": "Reported",
+      "src": "What's On Disney Plus",
+      "url": "https://whatsondisneyplus.com/whats-coming-to-disney-in-december-2026-us/",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
     }
   ]
 }
