@@ -109,6 +109,26 @@ def main():
             x.update(poster=poster,artworkSource="TMDB",artworkScope=scope,tmdbId=y["id"],tmdbType=m)
             backdrop=image(y.get("backdrop_path"))
             if backdrop: x["backdrop"]=backdrop
+            # Search results already contain vote data; suppress tiny samples.
+            if y.get("vote_count",0)>=10 and isinstance(y.get("vote_average"),(int,float)):
+                x["tmdbRating"]=round(y["vote_average"],1)
+                x["tmdbVotes"]=y["vote_count"]
+            detail=api(m+"/"+str(y["id"]),{"append_to_response":"credits,videos"})
+            cast=[c.get("name") for c in detail.get("credits",{}).get("cast",[])[:8] if c.get("name")]
+            if cast: x["tmdbCast"]=cast
+            videos=detail.get("videos",{}).get("results",[])
+            # Only attach explicitly official trailers for new titles; returning seasons
+            # require season-level video metadata to avoid advertising an old trailer.
+            if m=="tv" and x.get("season"):
+                sn=re.search(r"Season\s+(\d+)",x["season"],re.I)
+                if sn:
+                    videos=api("tv/"+str(y["id"])+"/season/"+sn.group(1)+"/videos").get("results",[])
+                else: videos=[]
+            elif m=="tv" and x.get("kind")!="New": videos=[]
+            trailers=[v for v in videos if v.get("site")=="YouTube" and v.get("type")=="Trailer" and v.get("official") is True and re.fullmatch(r"[A-Za-z0-9_-]{11}",v.get("key",""))]
+            if trailers:
+                trailers.sort(key=lambda v:v.get("published_at",""),reverse=True)
+                x["tmdbTrailerKey"]=trailers[0]["key"]
             count+=1
             season_count+=int(scope=="season")
         except PermissionError:
