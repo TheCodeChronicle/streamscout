@@ -28,42 +28,96 @@ def main():
         if not api("configuration"): print("Artwork skipped: TMDB unavailable."); return
     except PermissionError: print("Artwork skipped: TMDB authentication rejected."); return
     count=0
+    season_count=0
+    unmatched=[]
+    # Explicit aliases refer to the same work; never infer a sequel from its predecessor.
+    aliases={
+        "One Piece (live-action)":["ONE PIECE"],
+        "Dan Da Dan":["DAN DA DAN","Dandadan"],
+        "The Dangers in My Heart":["Boku no Kokoro no Yabai Yatsu"],
+        "Hirayasumi":["ひらやすみ"],
+        "MASHLE: MAGIC AND MUSCLES":["Mashle"],
+        "Harry Potter (HBO series)":["Harry Potter"],
+        "Maxton Hall – The World Between Us":["Maxton Hall - The World Between Us"],
+    }
+    def year(value):
+        return int(value[:4]) if isinstance(value,str) and re.match(r"^\d{4}",value) else None
+    def date_ok(x,m,y):
+        a=year(x.get("d")); b=year(y.get("release_date") or y.get("first_air_date"))
+        if a and b and (m=="movie" or x.get("kind")=="New") and abs(a-b)>1: return False
+        return True
+    def get_candidates(x,m):
+        titles=[x["t"]]+aliases.get(x["t"],[])
+        clean=re.sub(r"\s*\((?:live.action|HBO series|TV series|\d{4})\)\s*$","",x["t"],flags=re.I)
+        if clean!=x["t"] and clean not in titles: titles.append(clean)
+        accepted={norm(t) for t in titles}
+        found={}
+        for title in titles:
+            data=api("search/"+m,{"query":title,"include_adult":"false","language":"en-US","page":1})
+            for y in data.get("results",[]):
+                if y.get("adult") or not date_ok(x,m,y): continue
+                names=[y.get("title"),y.get("name"),y.get("original_title"),y.get("original_name")]
+                if not accepted.intersection(norm(z) for z in names if z): continue
+                found[y["id"]]=y
+            if found: break
+            time.sleep(.12)
+        return [(m,y) for y in found.values()]
+    def choose(x,matches):
+        if len(matches)==1: return matches[0]
+        # Disambiguate only when an independent strong signal exists.
+        known={norm(c) for c in x.get("cast",[]) if isinstance(c,str)} if isinstance(x.get("cast"),list) else set()
+        if not known or len(matches)>5: return None
+        scored=[]
+        for m,y in matches:
+            credits=api(m+"/"+str(y["id"])+"/credits")
+            overlap=known.intersection(norm(c.get("name")) for c in credits.get("cast",[]))
+            if overlap: scored.append((len(overlap),m,y))
+        scored.sort(key=lambda v:v[0],reverse=True)
+        if scored and (len(scored)==1 or scored[0][0]>scored[1][0]): return scored[0][1:]
+        return None
     for x in db["titles"]:
         if x.get("poster"): continue
         typ=x.get("type")
         if typ not in ("Movie","Series","Documentary","Special"): continue
         modes=["tv"] if typ=="Series" else ["movie"] if typ=="Movie" else ["movie","tv"]
-        matches=[]
-        for m in modes:
-            try:
-                data=api("search/"+m,{"query":x["t"],"include_adult":"false","language":"en-US","page":1})
-            except PermissionError: print("Artwork stopped: authorization rejected."); break
-            for y in data.get("results",[]):
-                if y.get("adult") or norm(y.get("title") or y.get("name"))!=norm(x["t"]): continue
-                if not y.get("poster_path"): continue
-                first=y.get("release_date") or y.get("first_air_date") or ""
-                if m=="movie" and x.get("d") and first and abs(int(first[:4])-int(x["d"][:4]))>1: continue
-                if m=="tv" and x.get("kind")=="New" and x.get("d") and first and abs(int(first[:4])-int(x["d"][:4]))>1: continue
-                matches.append((m,y))
-            time.sleep(.15)
-        if len(matches)!=1: continue
-        m,y=matches[0]
-        poster=image(y.get("poster_path"))
-        if not poster: continue
-        scope="title"
-        if m=="tv":
-            n=re.search(r"Season\s+(\d+)",x.get("season",""),re.I)
-            if n:
-                try: season=api("tv/"+str(y["id"])+"/season/"+n.group(1))
-                except PermissionError: season={}
-                specific=image(season.get("poster_path"))
-                if specific: poster=specific; scope="season"
-        x.update(poster=poster,artworkSource="TMDB",artworkScope=scope,tmdbId=y["id"],tmdbType=m)
-        backdrop=image(y.get("backdrop_path"))
-        if backdrop: x["backdrop"]=backdrop
-        count+=1
+        try:
+            matches=[]
+            for m in modes:
+                matches.extend(get_candidates(x,m))
+                time.sleep(.12)
+            selected=choose(x,matches)
+            if not selected:
+                unmatched.append({"id":x["id"],"title":x["t"],"reason":"ambiguous" if matches else "no exact title match"})
+                continue
+            m,y=selected
+            poster=image(y.get("poster_path"))
+            scope="title"
+            if m=="tv":
+                n=re.search(r"Season\s+(\d+)",x.get("season",""),re.I)
+                if n:
+                    season=api("tv/"+str(y["id"])+"/season/"+n.group(1))
+                    specific=image(season.get("poster_path"))
+                    if specific: poster=specific; scope="season"
+            if not poster:
+                detail=api(m+"/"+str(y["id"])+"/images",{"include_image_language":"en,null"})
+                posters=detail.get("posters",[])
+                if posters:
+                    poster=image(posters[0].get("file_path"))
+            if not poster:
+                unmatched.append({"id":x["id"],"title":x["t"],"reason":"no poster available"})
+                continue
+            x.update(poster=poster,artworkSource="TMDB",artworkScope=scope,tmdbId=y["id"],tmdbType=m)
+            backdrop=image(y.get("backdrop_path"))
+            if backdrop: x["backdrop"]=backdrop
+            count+=1
+            season_count+=int(scope=="season")
+        except PermissionError:
+            print("Artwork stopped: authorization rejected.")
+            break
+    report={"total":len(db["titles"]),"matched":sum(bool(x.get("poster")) for x in db["titles"]),"season_specific":season_count,"unmatched":unmatched}
+    Path("artwork-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     temp=p.with_suffix(".tmp")
     temp.write_text(json.dumps(db,ensure_ascii=False,indent=2))
     temp.replace(p)
-    print("Artwork matched:",count,"of",len(db["titles"]))
+    print("Artwork matched:",count,"of",len(db["titles"]),"; season-specific:",season_count,"; unmatched:",len(unmatched))
 if __name__=="__main__": main()
