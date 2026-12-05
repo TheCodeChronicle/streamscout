@@ -6584,6 +6584,93 @@
       "syn": "Synopsis not yet released.",
       "v": "2026-12-05",
       "added": "2026-12-05"
+    },
+    {
+      "id": "ss-hbomax-practicalmagic2",
+      "t": "Practical Magic 2",
+      "s": "HBO Max",
+      "d": "2026-12-11",
+      "dp": "exact",
+      "type": "Movie",
+      "genre": "Fantasy comedy",
+      "kind": "New",
+      "season": "",
+      "syn": "A sequel to the 1998 fantasy film.",
+      "status": "Reported",
+      "src": "When to Stream",
+      "url": "https://whentostream.com/practical-magic-2-gets-hbo-max-streaming-premiere-date/",
+      "v": "2026-12-05",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "ss-peacock-spaweekend",
+      "t": "Spa Weekend",
+      "s": "Peacock",
+      "d": "2026-12-25",
+      "dp": "exact",
+      "type": "Movie",
+      "genre": "Comedy",
+      "kind": "New",
+      "season": "",
+      "syn": "Four longtime friends take a break at a luxury spa.",
+      "status": "Reported",
+      "src": "When to Stream",
+      "url": "https://whentostream.com/comedy-spa-weekend-gets-peacock-streaming-premiere-date/",
+      "v": "2026-12-05",
+      "added": "2026-12-05",
+      "cast": [
+        "Leslie Mann",
+        "Isla Fisher",
+        "Michelle Buteau",
+        "Anna Faris",
+        "Adam Demos"
+      ]
+    },
+    {
+      "id": "ss-criterionchannel-thesamuraiandtheprisoner",
+      "t": "The Samurai and the Prisoner",
+      "s": "Criterion Channel",
+      "d": "2026-12-15",
+      "dp": "exact",
+      "type": "Movie",
+      "genre": "Historical mystery",
+      "kind": "New",
+      "season": "",
+      "syn": "A besieged Japanese lord seeks help from an imprisoned strategist to solve mysteries in his castle.",
+      "status": "Reported",
+      "src": "When to Stream",
+      "url": "https://whentostream.com/kiyoshi-kurosawas-the-samurai-and-the-prisoner-gets-criterion-channel-streaming-premiere-date/",
+      "v": "2026-12-05",
+      "added": "2026-12-05",
+      "cast": [
+        "Masahiro Motoki",
+        "Masaki Suda",
+        "Yuriko Yoshitaka",
+        "Munetaka Aoki",
+        "Ryota Miyadate"
+      ]
+    },
+    {
+      "id": "ss-shudder-somnium",
+      "t": "Somnium",
+      "s": "Shudder",
+      "d": "2026-12-18",
+      "dp": "exact",
+      "type": "Movie",
+      "genre": "Science fiction horror",
+      "kind": "New",
+      "season": "",
+      "syn": "An experimental sleep clinic offers a treatment with unexpected consequences.",
+      "status": "Reported",
+      "src": "When to Stream",
+      "url": "https://whentostream.com/heres-whats-streaming-on-shudder-in-december-2026/",
+      "v": "2026-12-05",
+      "added": "2026-12-05",
+      "cast": [
+        "Chloë Levine",
+        "Grace Van Dien",
+        "Johnathan Schaech"
+      ]
     }
   ]
 }
