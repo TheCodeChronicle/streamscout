@@ -44,7 +44,7 @@ def main():
         return int(value[:4]) if isinstance(value,str) and re.match(r"^\d{4}",value) else None
     def date_ok(x,m,y):
         a=x.get("originalYear") or year(x.get("d")); b=year(y.get("release_date") or y.get("first_air_date"))
-        if x.get("originalYear") and b and a!=b: return False
+        if x.get("originalYear") and (not b or a!=b): return False
         if a and b and (m=="movie" or x.get("kind")=="New") and abs(a-b)>1: return False
         return True
     def get_candidates(x,m):

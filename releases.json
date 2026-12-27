@@ -4042,7 +4042,8 @@
       "status": "Reported",
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
-      "v": "2026-12-05"
+      "v": "2026-12-05",
+      "originalYear": 2023
     },
     {
       "id": "ss-running-point",
@@ -4901,7 +4902,8 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "originalYear": 2020
     },
     {
       "id": "ss-it-welcome-to-derry",
@@ -5016,7 +5018,8 @@
       "status": "Reported",
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
-      "v": "2026-12-05"
+      "v": "2026-12-05",
+      "originalYear": 2021
     },
     {
       "id": "ss-youth",
@@ -8751,7 +8754,8 @@
       "src": "Hulu Press",
       "url": "https://press.hulu.com/schedule/january-2027/",
       "v": "2026-12-26",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "originalYear": 2019
     },
     {
       "id": "ss27-hulu-thefable-s2",
@@ -8874,7 +8878,8 @@
       "src": "Disney+ Press",
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
       "v": "2026-12-26",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "originalYear": 2018
     },
     {
       "id": "ss27-hulu-therookienorth-s1",

@@ -118,3 +118,8 @@ No release dates changed in this batch. No paid services added.
 - Production baseline 533 records, 420 assigned posters, 113 missing, 117 season-specific and 356 backdrops (Render build log 2026-12-27 06:18 UTC).
 - Expanded exact recorded alternative-title searches, removed early alias exit, improved fallback selection for valid image paths and added platform disambiguation for matching TV titles. Missing-poster inventory now emitted in build logs for review.
 - No newly recovered images claimed until production build verification. Direct public artwork report retrieval was unavailable in browsing tool. No release data changed.
+
+## Master completion — artwork health and identity
+- Added original production years for five previously identified ambiguous series: One Piece live action, The Rookie, Industry, The White Lotus and the US Masked Singer. No premiere dates changed. Require matching original year when present.
+- Added read-only weekly production artwork HTTP/content-type audit; bounded feed, restricted image hosts, no redirects, four workers. Does not delete images or establish dimensions/licensing.
+- 533 records preserved, 13 structured evidence records. New CI/deployment and recovery counts pending.
