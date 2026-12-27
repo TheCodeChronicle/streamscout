@@ -26,3 +26,8 @@ No release dates changed in this batch. No paid services added.
 - Reopened five official calendars. Added 64 availability records; updated 2. Conflicting Baywatch dates flagged; existing candidates preserved.
 - Improved artwork matching using original release year, larger backdrops, and independent fallback when TMDB unavailable.
 - Previous validation run 52044742835 passed. New CI and deployment pending.
+
+## SS-23 platform aliases
+- Migrated 26 Apple TV+ records to Apple TV; retained legacy names and IDs. Apple official naming: https://www.apple.com/tv-pr/about/.
+- Legacy cached data, imports and saved service preferences normalize Apple TV+ and Max. No release dates or confidence statuses changed.
+- Strengthened validation to compare full embedded and source feed contents. CI and deployment pending.

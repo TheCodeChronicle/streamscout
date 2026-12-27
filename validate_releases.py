@@ -46,7 +46,7 @@ def main():
     services=json.loads(re.search(r'var SV=(\[[^\n]+\]);',html).group(1))
     result=audit(data,services)
     embedded=json.loads(re.search(r'var DB=(\{[^\n]+\});',html).group(1))
-    if {x['id'] for x in embedded['titles']}!={x['id'] for x in data['titles']}: result['errors'].append('Embedded and external feed ID sets differ')
+    if embedded != data: result['errors'].append('Embedded and external feed contents differ')
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return bool(result['errors'])
 if __name__=='__main__': sys.exit(main())

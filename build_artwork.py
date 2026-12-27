@@ -146,7 +146,7 @@ def main():
         return value if isinstance(value,str) and re.fullmatch(r"https://static\.tvmaze\.com/uploads/images/[A-Za-z0-9_./-]+",value) else None
     def service(value):
         v=norm(value)
-        return {"hbomax":"max","amazonprimevideo":"primevideo","amazon":"primevideo","appletv":"appletvplus","disney":"disneyplus"}.get(v,v)
+        return {"hbomax":"max","amazonprimevideo":"primevideo","amazon":"primevideo","appletvplus":"appletv","disney":"disneyplus"}.get(v,v)
     maze_count=0
     for x in db["titles"]:
         if x.get("poster") or x.get("type") not in ("Series","Documentary"): continue

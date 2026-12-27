@@ -2441,7 +2441,7 @@
     {
       "id": "appletv-timberlake",
       "t": "TIMBERLAKE",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2026-12-11",
       "dp": "exact",
       "type": "Documentary",
@@ -2452,7 +2452,8 @@
       "status": "Reported",
       "src": "Tom’s Guide",
       "url": "https://www.tomsguide.com/entertainment/apple-tv/everything-new-on-apple-tv-in-december-2026-justin-timberlake-doc-fraggle-rock-holiday-special-and-more",
-      "v": "2026-11-30"
+      "v": "2026-11-30",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "peacock-the-eternal-sunshine-diaries-the-making-of-the-tour",
@@ -2537,7 +2538,7 @@
     {
       "id": "appletv-the-wanted-man",
       "t": "The Wanted Man",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-01-06",
       "dp": "exact",
       "type": "Series",
@@ -2563,12 +2564,13 @@
         "premiereEpisodes": 2,
         "frequency": "weekly",
         "finale": "2027-02-17"
-      }
+      },
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "appletv-neuromancer",
       "t": "Neuromancer",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-01-22",
       "dp": "exact",
       "type": "Series",
@@ -2579,12 +2581,13 @@
       "status": "Reported",
       "src": "TVLine 2027 premieres list",
       "url": "https://www.tvline.com/2332214/2027-new-tv-shows/",
-      "v": "2026-11-30"
+      "v": "2026-11-30",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "appletv-she-s-fine",
       "t": "She’s Fine",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-01-27",
       "dp": "exact",
       "type": "Series",
@@ -2595,12 +2598,13 @@
       "status": "Reported",
       "src": "TVLine 2027 premieres list",
       "url": "https://www.tvline.com/2332214/2027-new-tv-shows/",
-      "v": "2026-11-30"
+      "v": "2026-11-30",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "appletv-prodigies",
       "t": "Prodigies",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-02-10",
       "dp": "exact",
       "type": "Series",
@@ -2611,12 +2615,13 @@
       "status": "Reported",
       "src": "TVLine 2027 premieres list",
       "url": "https://www.tvline.com/2332214/2027-new-tv-shows/",
-      "v": "2026-11-30"
+      "v": "2026-11-30",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "appletv-wild-things",
       "t": "Wild Things",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-04-16",
       "dp": "exact",
       "type": "Series",
@@ -2627,7 +2632,8 @@
       "status": "Reported",
       "src": "TVLine 2027 premieres list",
       "url": "https://www.tvline.com/2332214/2027-new-tv-shows/",
-      "v": "2026-11-30"
+      "v": "2026-11-30",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "primevideo-criminal",
@@ -4064,7 +4070,7 @@
     {
       "id": "ss-the-buccaneers",
       "t": "The Buccaneers",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4076,12 +4082,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-for-all-mankind",
       "t": "For All Mankind",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4093,12 +4100,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-foundation",
       "t": "Foundation",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4110,12 +4118,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-imperfect-women",
       "t": "Imperfect Women",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4127,12 +4136,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-margo-s-got-money-troubles",
       "t": "Margo's Got Money Troubles",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4144,12 +4154,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-maximum-pleasure-guaranteed",
       "t": "Maximum Pleasure Guaranteed",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4161,12 +4172,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-the-morning-show",
       "t": "The Morning Show",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-03-31",
       "dp": "exact",
       "type": "Series",
@@ -4180,12 +4192,13 @@
       "v": "2026-12-05",
       "history": [
         "2026-12-05: 2027 → 2027-03-31"
-      ]
+      ],
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-murderbot",
       "t": "Murderbot",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4197,12 +4210,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-platonic",
       "t": "Platonic",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4214,12 +4228,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-pluribus",
       "t": "Pluribus",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4231,12 +4246,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-presumed-innocent",
       "t": "Presumed Innocent",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-02-19",
       "dp": "exact",
       "type": "Series",
@@ -4247,12 +4263,13 @@
       "status": "Reported",
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
-      "v": "2026-12-05"
+      "v": "2026-12-05",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-severance",
       "t": "Severance",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4264,12 +4281,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-shrinking",
       "t": "Shrinking",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4281,12 +4299,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-silo",
       "t": "Silo",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-07-09",
       "dp": "exact",
       "type": "Series",
@@ -4297,12 +4316,13 @@
       "status": "Reported",
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
-      "v": "2026-12-05"
+      "v": "2026-12-05",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-slow-horses",
       "t": "Slow Horses",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4314,12 +4334,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-the-studio",
       "t": "The Studio",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027-03-17",
       "dp": "exact",
       "type": "Series",
@@ -4330,12 +4351,13 @@
       "status": "Reported",
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
-      "v": "2026-12-05"
+      "v": "2026-12-05",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-ted-lasso",
       "t": "Ted Lasso",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4347,12 +4369,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-widow-s-bay",
       "t": "Widow's Bay",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4364,12 +4387,13 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-your-friends-neighbors",
       "t": "Your Friends & Neighbors",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "",
       "dp": "",
       "type": "Series",
@@ -4381,7 +4405,8 @@
       "src": "TVLine renewal scorecard",
       "url": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/",
       "v": "2026-12-05",
-      "stage": "Renewed"
+      "stage": "Renewed",
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-ballard",
@@ -5730,7 +5755,7 @@
     {
       "id": "ss-appletv-the-choir",
       "t": "The Choir",
-      "s": "Apple TV+",
+      "s": "Apple TV",
       "d": "2027",
       "dp": "year",
       "type": "Series",
@@ -5746,7 +5771,8 @@
       "cast": [
         "Ruth Jones",
         "James Corden"
-      ]
+      ],
+      "legacyPlatform": "Apple TV+"
     },
     {
       "id": "ss-netflix-rabbit-rabbit",
