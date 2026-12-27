@@ -17,7 +17,7 @@ def page(path,title,desc,body,schema=None):
     target=Path(path)/"index.html"; target.parent.mkdir(parents=True,exist_ok=True)
     url=BASE+"/"+path+"/"
     structured=json.dumps(schema or {"@context":"https://schema.org","@type":"WebPage","name":title,"url":url},ensure_ascii=False).replace("<","\\u003c")
-    target.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>'+esc(title)+' | StreamScout</title><meta name="description" content="'+esc(desc)+'"><link rel="canonical" href="'+esc(url)+'"><meta property="og:title" content="'+esc(title)+'"><script type="application/ld+json">'+structured+'</script><style>body{background:#090c13;color:#f4f6fb;font:16px/1.55 system-ui;margin:auto;padding:20px;max-width:900px}a{color:#8dcaff}article{background:#172132;padding:16px;border-radius:12px;margin:12px 0}h1{line-height:1.2}small{color:#b4c0d3}img{max-width:150px;height:auto;float:right;margin:0 0 12px 12px}article{overflow:auto}.seo-placeholder{box-sizing:border-box;width:150px;aspect-ratio:2/3;float:right;margin:0 0 12px 12px;background:linear-gradient(145deg,#34466b,#101725);border:1px solid #ffffff30;border-radius:10px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:12px;overflow-wrap:anywhere;color:#fff}.seo-placeholder strong{font-size:13px;line-height:1.2}.seo-placeholder small{font-size:9px;color:#dbe3f3}a:focus-visible{outline:3px solid white}nav{display:flex;gap:16px;flex-wrap:wrap}</style></head><body><nav><a href="/">StreamScout home</a><a href="/services/">Streaming services</a></nav><main><h1>'+esc(title)+'</h1>'+body+'<p><small>First U.S. streaming premieres and new seasons only. Later catalog additions and platform transfers are excluded. Original premiere dates and platforms remain subject to source verification.</small></p></main><footer><small>This product uses the TMDB API but is not endorsed or certified by TMDB.</small></footer></body></html>',encoding="utf-8")
+    target.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>'+esc(title)+' | StreamScout</title><meta name="description" content="'+esc(desc)+'"><link rel="canonical" href="'+esc(url)+'"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:url" content="'+esc(url)+'"><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><script type="application/ld+json">'+structured+'</script><style>body{background:#090c13;color:#f4f6fb;font:16px/1.55 system-ui;margin:auto;padding:20px;max-width:900px}a{color:#8dcaff}article{background:#172132;padding:16px;border-radius:12px;margin:12px 0}h1{line-height:1.2}small{color:#b4c0d3}img{max-width:150px;height:auto;float:right;margin:0 0 12px 12px}article{overflow:auto}.seo-placeholder{box-sizing:border-box;width:150px;aspect-ratio:2/3;float:right;margin:0 0 12px 12px;background:linear-gradient(145deg,#34466b,#101725);border:1px solid #ffffff30;border-radius:10px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:12px;overflow-wrap:anywhere;color:#fff}.seo-placeholder strong{font-size:13px;line-height:1.2}.seo-placeholder small{font-size:9px;color:#dbe3f3}a:focus-visible{outline:3px solid white}nav{display:flex;gap:16px;flex-wrap:wrap}</style></head><body><nav><a href="/">StreamScout home</a><a href="/services/">Streaming services</a><a href="/calendar/">Monthly calendars</a><a href="/genres/">Genres</a></nav><main><h1>'+esc(title)+'</h1>'+body+'<p><small>First U.S. streaming premieres and new seasons only. Later catalog additions and platform transfers are excluded. Original premiere dates and platforms remain subject to source verification.</small></p></main><footer><small>This product uses the TMDB API but is not endorsed or certified by TMDB.</small></footer></body></html>',encoding="utf-8")
     return url
 def generate():
     db=json.loads(Path("releases.json").read_text(encoding="utf-8"))
@@ -49,6 +49,42 @@ def generate():
             items.append('<article><a href="/'+dest+'/"><strong>'+esc(x["t"])+'</strong></a><br><small>'+esc(date_label(x))+' · '+esc(x["status"])+' · '+esc(x.get("season") or x["type"])+'</small></article>')
         urls.append(page(path,service+" streaming release calendar","Recorded U.S. release dates, announcements and confidence levels for "+service+".",'<p>'+str(len(rows))+' recorded releases, including historical entries and announcements.</p>'+''.join(items)))
     urls.append(page("services","U.S. streaming service directory","Browse StreamScout release coverage by streaming service.",'<ul>'+''.join(directory)+'</ul>'))
+    # Broad, meaningful categories instead of hundreds of near-duplicate tag pages.
+    categories={
+        "Action & adventure":r"\b(action|adventure|superhero|western)\b",
+        "Animation & anime":r"\b(animat\w*|anime)\b",
+        "Comedy":r"\b(comedy|stand.up|sitcom)\b",
+        "Documentaries":r"\b(documentar\w*|docuseries|nature)\b",
+        "Drama":r"\b(drama|k.drama)\b",
+        "Family":r"\b(family|kids|children)\b",
+        "Fantasy & science fiction":r"\b(fantasy|sci.fi|science fiction)\b",
+        "Music & performance":r"\b(music|concert|performance|musical)\b",
+        "Reality & competition":r"\b(reality|competition|game show)\b",
+        "Sports":r"\b(sports|tennis|wrestling|boxing)\b",
+    }
+    monthly=defaultdict(list)
+    for x in db["titles"]:
+        d=x.get("d") or ""
+        if re.fullmatch(r"\d{4}-(?:0[1-9]|1[0-2])(?:-\d{2})?",d):
+            monthly[d[:7]].append(x)
+    def cards(rows):
+        return "".join('<article><a href="/title/'+esc(x["id"])+'/"><strong>'+esc(x["t"])+'</strong></a><br><small>'+esc(x["s"])+' · '+esc(date_label(x))+' · '+esc(x["status"])+' · '+esc(x.get("season") or x["type"])+'</small></article>' for x in sorted(rows,key=lambda x:(x.get("d") or "9999",x["t"])))
+    from datetime import date
+    month_links=[]
+    for month,rows in sorted(monthly.items()):
+        label=date.fromisoformat(month+"-01").strftime("%B %Y")
+        path="calendar/"+month
+        month_links.append('<li><a href="/'+path+'/">'+esc(label)+'</a> — '+str(len(rows))+' recorded releases</li>')
+        urls.append(page(path,label+" streaming premieres","Browse recorded U.S. streaming premieres and new seasons for "+label+".",'<p>Dates may be tentative. Year-only and undated announcements are not assigned to a month.</p>'+cards(rows)))
+    urls.append(page("calendar","Monthly streaming premiere calendars","Browse recorded streaming premieres by month.",'<ul>'+''.join(month_links)+'</ul>'))
+    genre_links=[]
+    for genre,pattern in categories.items():
+        rows=[x for x in db["titles"] if re.search(pattern,str(x.get("genre") or "")+" "+str(x.get("type") or ""),re.I)]
+        if not rows: continue
+        path="genre/"+slug(genre)
+        genre_links.append('<li><a href="/'+path+'/">'+esc(genre)+'</a> — '+str(len(rows))+' recorded releases</li>')
+        urls.append(page(path,genre+" streaming premieres","Browse recorded U.S. streaming premiere information for "+genre+".",'<p>Titles may appear in more than one genre. Dates and platforms remain subject to source review.</p>'+cards(rows)))
+    urls.append(page("genres","Streaming premieres by genre","Browse release calendars by genre.",'<ul>'+''.join(genre_links)+'</ul>'))
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for url in sorted(set(urls)): SubElement(SubElement(root,"url"),"loc").text=url
     Path("sitemap.xml").write_bytes(tostring(root,encoding="utf-8",xml_declaration=True))

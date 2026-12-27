@@ -132,3 +132,7 @@ No release dates changed in this batch. No paid services added.
 ## Premiere evidence filter
 - Added all/recorded/needed filter, Spanish options, filter reset and browser regression test. Recorded means structural evidence exists; not independently certified.
 - Generated title pages display source evidence or review-needed status. No release dates or records changed. Prior premium artwork build passed data, SEO and browser workflows; production deployment pending at inspection.
+
+## Monthly and genre SEO directories
+- Added crawlable monthly calendars from recorded month/day dates, broad nonempty genre groups, directory navigation, sitemap integration and Open Graph descriptions/URLs. No additional release claims; dates remain subject to verification.
+- Added sitemap and route regression checks. Generated directory pages currently English; primary navigation EN/ES. CI and production verification pending.
