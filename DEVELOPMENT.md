@@ -60,3 +60,8 @@ No release dates changed in this batch. No paid services added.
 - Bilingual build deployed live; data CI 52049670452 passed.
 - Added Chromium and WebKit browser test matrix covering search, language/theme persistence, calculator arithmetic, watchlist and viewport widths. External artwork requests blocked in deterministic test environment.
 - Browser workflow execution pending; local static-server checks do not substitute for production or physical iOS testing.
+
+## SS-34 — browser runner repair
+- Browser QA 52050828837 failed before executing tests: Ubuntu 26.04 unsupported by pinned Playwright 1.51.0. Both Chromium and WebKit dependency setup failed.
+- Pinned runner to Ubuntu 24.04; browser assertions remain unchanged. New run pending.
+- Render confirmed bd493e1 live. No release data changed.
