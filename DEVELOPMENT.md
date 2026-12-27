@@ -113,3 +113,8 @@ No release dates changed in this batch. No paid services added.
 
 ## Uploaded research — Kennedy
 - Added Kennedy season 1, March 25, 2027, eight episodes, after checking Netflix Tudum directly. The proposed Traitors S5 addition overlaps the existing record and was not imported. Other proposed dates not independently established in this batch. CI/deployment pending.
+
+## Artwork recovery — matching improvements
+- Production baseline 533 records, 420 assigned posters, 113 missing, 117 season-specific and 356 backdrops (Render build log 2026-12-27 06:18 UTC).
+- Expanded exact recorded alternative-title searches, removed early alias exit, improved fallback selection for valid image paths and added platform disambiguation for matching TV titles. Missing-poster inventory now emitted in build logs for review.
+- No newly recovered images claimed until production build verification. Direct public artwork report retrieval was unavailable in browsing tool. No release data changed.

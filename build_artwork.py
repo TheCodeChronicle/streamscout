@@ -49,6 +49,10 @@ def main():
         return True
     def get_candidates(x,m):
         titles=[x["t"]]+aliases.get(x["t"],[])
+        # Explicit alternative titles recorded by research, never fuzzy matches.
+        if isinstance(x.get("altTitles"),list):
+            titles.extend(t for t in x["altTitles"] if isinstance(t,str) and t.strip())
+        titles=list(dict.fromkeys(titles))
         clean=re.sub(r"\s*\((?:live.action|HBO series|TV series|\d{4})\)\s*$","",x["t"],flags=re.I)
         if clean!=x["t"] and clean not in titles: titles.append(clean)
         accepted={norm(t) for t in titles}
@@ -60,11 +64,23 @@ def main():
                 names=[y.get("title"),y.get("name"),y.get("original_title"),y.get("original_name")]
                 if not accepted.intersection(norm(z) for z in names if z): continue
                 found[y["id"]]=y
-            if found: break
+            # Search every recorded alias: the first result may be a different work.
             time.sleep(.12)
         return [(m,y) for y in found.values()]
     def choose(x,matches):
         if len(matches)==1: return matches[0]
+        # A verified original platform can disambiguate TV titles with the same name.
+        e=x.get("premiereEvidence") or {}
+        if e.get("originalService")==x.get("s") and e.get("scope")=="first-us-streaming" and len(matches)<=5 and all(m=="tv" for m,y in matches):
+            platform=norm(x["s"])
+            platform={"hbomax":"max","appletvplus":"appletv","disney":"disneyplus"}.get(platform,platform)
+            network_matches=[]
+            for m,y in matches:
+                detail=api("tv/"+str(y["id"]))
+                names={norm(n.get("name")) for n in detail.get("networks",[])}
+                names={{"hbomax":"max","appletvplus":"appletv","disney":"disneyplus","amazonprimevideo":"primevideo"}.get(n,n) for n in names}
+                if platform in names: network_matches.append((m,y))
+            if len(network_matches)==1: return network_matches[0]
         # Disambiguate only when an independent strong signal exists.
         known={norm(c) for c in x.get("cast",[]) if isinstance(c,str)} if isinstance(x.get("cast"),list) else set()
         if not known or len(matches)>5: return None
@@ -102,8 +118,9 @@ def main():
             if not poster:
                 detail=api(m+"/"+str(y["id"])+"/images",{"include_image_language":"en,null"})
                 posters=detail.get("posters",[])
-                if posters:
-                    poster=image(posters[0].get("file_path"))
+                for candidate in posters:
+                    poster=image(candidate.get("file_path"))
+                    if poster: break
             if not poster:
                 unmatched.append({"id":x["id"],"title":x["t"],"reason":"no poster available"})
                 continue
@@ -189,6 +206,8 @@ def main():
         row["backdrop"]+=bool(x.get("backdrop"))
     report={"total":len(db["titles"]),"matched":sum(bool(x.get("poster")) for x in db["titles"]),"season_specific":sum(x.get("artworkScope")=="season" and bool(x.get("poster")) for x in db["titles"]),"unmatched":missing,"missing_count":len(missing),"backdrop_count":sum(bool(x.get("backdrop")) for x in db["titles"]),"providers":dict(providers),"by_service":by_service,"tmdb_available":tmdb_ready,"note":"Matched means a poster URL was assigned, not that its dimensions or HTTP availability were verified."}
     assert report["matched"]+report["missing_count"]==report["total"]
+    for item in missing:
+        print("Missing poster:",json.dumps(item,ensure_ascii=False))
     print("Artwork coverage summary:",json.dumps({k:v for k,v in report.items() if k not in ("unmatched","by_service")},ensure_ascii=False))
     Path("artwork-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     temp=p.with_suffix(".tmp")
