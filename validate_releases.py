@@ -35,9 +35,10 @@ def audit(data, services):
         try: datetime.date.fromisoformat(x.get('v',''))
         except (ValueError,TypeError): errors.append(f'{label}: invalid verification date')
         counts[x.get('s','unknown')]+=1
-        groups[(norm(x.get('t')),norm(x.get('s')),norm(x.get('season')),norm(x.get('type')),str(d))].append(label)
+        groups[(norm(x.get('t')),norm(x.get('season')),norm(x.get('type')))].append(label)
+        if x.get('kind') not in ('New','Returning'): errors.append(f'{label}: non-premiere record')
     for group in groups.values():
-        if len(group)>1: warnings.append({'possible_duplicate':group})
+        if len(group)>1: errors.append('Duplicate premiere: '+', '.join(group))
     return {'total':len(rows),'errors':errors,'warnings':warnings,'platform_counts':dict(sorted(counts.items())),'empty_platforms':sorted(set(services)-set(counts)),'undated':sum(not x.get('d') for x in rows),'confirmed':sum(x.get('status')=='Confirmed' for x in rows),'missing_poster':sum(not x.get('poster') for x in rows),'note':'Missing posters refer to the inspected feed, not necessarily Render build output. Source URLs are structurally checked, not verified online.'}
 def main():
     p=argparse.ArgumentParser();p.add_argument('--feed',default='releases.json');p.add_argument('--html',default='index.html');a=p.parse_args()

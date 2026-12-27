@@ -80,3 +80,7 @@ No release dates changed in this batch. No paid services added.
 - SEO, data and browser QA passed for 39509ae; deploy building at inspection.
 - Added restrictive meta CSP for network/image origins (inline scripts/styles still required by legacy application), no-referrer policy, artwork URL allowlist, source URL parsing, prototype-safe watchlist and import field filtering, import size limit, and privacy disclosure.
 - Meta CSP cannot enforce frame-ancestors; server HTTP headers and full security audit remain outstanding. New QA/deploy pending.
+
+## Premiere-only scope
+- Initial US streaming premieres and new seasons only. Archived 60 licensed catalog entries and 6 duplicate candidates; 532 remain. No archive data destroyed. Consolidation is provisional, not independent source verification.
+- Updated public copy, research prompt, browser filtering and validation, SEO disclosure. QA and deployment pending.
