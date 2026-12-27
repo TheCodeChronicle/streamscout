@@ -101,3 +101,8 @@ No release dates changed in this batch. No paid services added.
 
 ## Apple TV primary-source premiere review
 - 6 scheduled original premieres corroborated via Apple TV Press; 3 confidence upgrades. Recorded structured evidence and episode counts; preserved dates and records. Future availability and deployment remain unverified.
+
+## Uploaded patch reconciliation — interface subset
+- Integrated forgiving search, accent folding, word-order independence, typo tolerance, recorded cast and alternate title search, evidence links and a bilingual evidence-recorded indicator. Indicator does not independently certify source authenticity.
+- Added two browser regression tests; cache version 4.8. All 532 source records unchanged; uploaded data additions and evidence claims remain pending source validation.
+- CI and Render deployment pending.

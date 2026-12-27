@@ -76,6 +76,15 @@ class BrowserTests(unittest.TestCase):
         self.assertTrue(self.page.evaluate("id => DB.titles.some(x=>x.id===id)",result["id"]))
         self.assertFalse(self.page.evaluate("DB.titles.some(x=>x.id==='test-cross-platform'||x.kind==='Licensed')"))
         self.assertTrue(self.page.evaluate("id => wl[id]===1",result["target"]))
+    def test_forgiving_search_and_evidence_badge(self):
+        r=self.page.evaluate("""()=>{const x={t:'Pokémon Neuromancer',syn:'',s:'Apple TV',genre:'',d:'2027-01-22',cast:['Example Actor']};
+          const e={scope:'first-us-streaming',originalService:'Apple TV',originalDate:'2027-01-22',verifiedOn:'2026-01-01',sourceName:'n',sourceUrl:'https://example.com/a'};
+          return [searchHit(x,'pokemon'),searchHit(x,'neuromancre'),searchHit(x,'neuromancer pokemon'),searchHit(x,'example actor'),searchHit(x,'zzzzzz'),premiereVerified(x),premiereVerified({...x,premiereEvidence:e}),premiereVerified({...x,d:'2027-02-01',premiereEvidence:e})]}""")
+        self.assertEqual(r,[True,True,True,True,False,False,True,False])
+    def test_evidence_survives_stale_cache(self):
+        result=self.page.evaluate("""()=>{const row=BASE.titles.find(x=>premiereVerified(x));const c=JSON.parse(JSON.stringify(BASE));c.titles.forEach(x=>delete x.premiereEvidence);localStorage.setItem(STORE,JSON.stringify(c));return row.id}""")
+        self.page.reload(wait_until="domcontentloaded")
+        self.assertTrue(self.page.evaluate("id=>premiereVerified(DB.titles.find(x=>x.id===id))",result))
     def test_mobile_and_desktop_width(self):
         for width in (320,390,768,1440):
             self.page.set_viewport_size({"width":width,"height":844})
