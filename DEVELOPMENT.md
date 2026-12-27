@@ -75,3 +75,8 @@ No release dates changed in this batch. No paid services added.
 - Browser acceptance run 52051686123 passed Chromium and WebKit. Render 73703ce live; build logs confirm 472/598 assigned posters, 126 missing, 411 backdrops, 119 season-specific. HTTP validation remains outstanding.
 - Added static generator for per-record title pages, populated service directories and sitemap; runs after artwork enrichment. Source links, confidence and date precision preserved. No current availability guarantees or new release data.
 - Added SEO route QA; deployment, indexing and test execution pending.
+
+## SS-33 — initial browser security and privacy hardening
+- SEO, data and browser QA passed for 39509ae; deploy building at inspection.
+- Added restrictive meta CSP for network/image origins (inline scripts/styles still required by legacy application), no-referrer policy, artwork URL allowlist, source URL parsing, prototype-safe watchlist and import field filtering, import size limit, and privacy disclosure.
+- Meta CSP cannot enforce frame-ancestors; server HTTP headers and full security audit remain outstanding. New QA/deploy pending.
