@@ -70,3 +70,8 @@ No release dates changed in this batch. No paid services added.
 - Added exhaustive missing-poster inventory including non-series and TMDB-unavailable cases, per-service counts, provider breakdown, backdrop counts and reconciliation assertion.
 - Build logs now include a concise coverage summary; counts represent assigned URLs, not HTTP or resolution validation.
 - Browser runner repair in progress (52051686123). New artwork build pending.
+
+## SS-30 — static SEO landing pages
+- Browser acceptance run 52051686123 passed Chromium and WebKit. Render 73703ce live; build logs confirm 472/598 assigned posters, 126 missing, 411 backdrops, 119 season-specific. HTTP validation remains outstanding.
+- Added static generator for per-record title pages, populated service directories and sitemap; runs after artwork enrichment. Source links, confidence and date precision preserved. No current availability guarantees or new release data.
+- Added SEO route QA; deployment, indexing and test execution pending.

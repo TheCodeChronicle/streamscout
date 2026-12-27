@@ -195,4 +195,7 @@ def main():
     temp.write_text(json.dumps(db,ensure_ascii=False,indent=2))
     temp.replace(p)
     print("Artwork matched:",count,"of",len(db["titles"]),"; season-specific:",season_count,"; unmatched:",len(unmatched))
-if __name__=="__main__": main()
+if __name__=="__main__":
+    main()
+    from generate_pages import generate
+    generate()
