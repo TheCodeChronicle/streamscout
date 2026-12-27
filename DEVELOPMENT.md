@@ -84,3 +84,8 @@ No release dates changed in this batch. No paid services added.
 ## Premiere-only scope
 - Initial US streaming premieres and new seasons only. Archived 60 licensed catalog entries and 6 duplicate candidates; 532 remain. No archive data destroyed. Consolidation is provisional, not independent source verification.
 - Updated public copy, research prompt, browser filtering and validation, SEO disclosure. QA and deployment pending.
+
+## Premiere policy regression protection
+- Premiere-only data and SEO CI passed; browser/deployment pending at inspection.
+- Base release identity takes precedence over stale cross-platform cache; saved duplicate watchlist IDs migrate to consolidated records. Same-date platform notes shown in details.
+- Added browser regression test for stale catalog data, cross-platform duplicate cache and watchlist migration. New tests pending.

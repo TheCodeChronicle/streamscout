@@ -61,6 +61,21 @@ class BrowserTests(unittest.TestCase):
         self.page.locator("#list .card.open [data-w]").click()
         self.page.locator("#t-wl").click()
         self.assertEqual(self.page.locator("#list .card").count(),1)
+    def test_premiere_policy_and_cache(self):
+        self.assertIn("First releases only",self.page.locator(".premierePolicy").inner_text())
+        result=self.page.evaluate("""() => {
+          const first=BASE.titles[0];
+          const old={...first,id:'test-cross-platform',s:first.s==='Netflix'?'Hulu':'Netflix',d:'2029-01-01'};
+          const licensed={...first,id:'test-licensed',t:'Old catalog title',kind:'Licensed'};
+          localStorage.setItem(STORE,JSON.stringify({...BASE,titles:[old,licensed,...BASE.titles]}));
+          const redirect=Object.keys(BASE.premiereRedirects||{})[0];
+          localStorage.setItem('ss_wl',JSON.stringify({[redirect]:1}));
+          return {id:first.id,target:BASE.premiereRedirects[redirect]};
+        }""")
+        self.page.reload(wait_until="domcontentloaded")
+        self.assertTrue(self.page.evaluate("id => DB.titles.some(x=>x.id===id)",result["id"]))
+        self.assertFalse(self.page.evaluate("DB.titles.some(x=>x.id==='test-cross-platform'||x.kind==='Licensed')"))
+        self.assertTrue(self.page.evaluate("id => wl[id]===1",result["target"]))
     def test_mobile_and_desktop_width(self):
         for width in (320,390,768,1440):
             self.page.set_viewport_size({"width":width,"height":844})
