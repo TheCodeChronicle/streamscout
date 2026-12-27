@@ -37,3 +37,9 @@ No release dates changed in this batch. No paid services added.
 - Added 9 records and refreshed 1 using AMC's December 17 official calendar. 0 identity conflicts deferred.
 - Added research queue for undated titles and empty services. BET+ retirement candidate documented, not automatically merged.
 - Live artwork report inaccessible via public browsing; no coverage claim. New CI/deployment pending.
+
+## SS-26 / SS-29 / SS-30 — discovery maintenance
+- CI 52047944923 passed for prior build; deployment was building at inspection.
+- Added 30-day recently released view and licensed catalog filter, removed duplicate date history, corrected research prompt to preserve cross-platform and historical entries.
+- Improved TVmaze alias matching and seven-day lookup cache (including negative results). Added WebSite structured data and social canonical metadata.
+- No release records changed; production browser verification pending.
