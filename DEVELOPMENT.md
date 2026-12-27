@@ -110,3 +110,6 @@ No release dates changed in this batch. No paid services added.
 ## Patch research integration — primary-source batch
 - Official Netflix Tudum, Peacock and AMC Global Media announcements checked. Three existing records updated with structured evidence; The Traitors corrected from Season 6/year-only to Season 5/January 14, 2027. No new rows or deletions.
 - Prior interface build 7369b4e live; data QA 52063321407 and browser QA 52063321409 passed. New build tests and deployment pending.
+
+## Uploaded research — Kennedy
+- Added Kennedy season 1, March 25, 2027, eight episodes, after checking Netflix Tudum directly. The proposed Traitors S5 addition overlaps the existing record and was not imported. Other proposed dates not independently established in this batch. CI/deployment pending.

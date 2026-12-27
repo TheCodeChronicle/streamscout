@@ -9331,6 +9331,33 @@
       "url": "https://www.amcglobalmedia.com/2026/12/17/amc-global-medias-january-highlights-include-mayfair-witches-salem-coven-irish-blood-mama-june-and-more/",
       "v": "2026-12-26",
       "added": "2026-12-26"
+    },
+    {
+      "id": "y27-kennedy-s1",
+      "t": "Kennedy",
+      "s": "Netflix",
+      "d": "2027-03-25",
+      "dp": "exact",
+      "type": "Series",
+      "genre": "Historical drama",
+      "kind": "New",
+      "season": "Season 1",
+      "syn": "A historical drama about the Kennedy family, beginning with Joseph and Rose Kennedy and their children in the 1930s.",
+      "status": "Confirmed",
+      "src": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/kennedy-series-plot-release-date-news",
+      "v": "2026-12-27",
+      "added": "2026-12-27",
+      "episodeCount": 8,
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-03-25",
+        "originalService": "Netflix",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/kennedy-series-plot-release-date-news",
+        "sourceName": "Netflix Tudum",
+        "verifiedOn": "2026-12-27",
+        "note": "Official announcement of the upcoming first season; future availability not yet observed."
+      }
     }
   ],
   "policy": "initial-release-only",
