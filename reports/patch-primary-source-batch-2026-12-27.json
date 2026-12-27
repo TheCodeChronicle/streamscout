@@ -1,0 +1,44 @@
+{
+  "reviewed": [
+    {
+      "id": "nf-3-body-problem",
+      "previous": {
+        "d": "2027-01-14",
+        "season": "Season 2",
+        "status": "Reported",
+        "url": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+      },
+      "season": "Season 2",
+      "date": "2027-01-14",
+      "src": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/3-body-problem-renewed"
+    },
+    {
+      "id": "peacock-the-traitors",
+      "previous": {
+        "d": "2027",
+        "season": "Season 6",
+        "status": "Confirmed",
+        "url": "https://www.peacocktv.com/blog/peacock-fall-2026-schedule-complete-list-of-shows"
+      },
+      "season": "Season 5",
+      "date": "2027-01-14",
+      "src": "Peacock",
+      "url": "https://www.peacocktv.com/blog/the-traitors-season-5-schedule-episode-time"
+    },
+    {
+      "id": "amc27-acorntv-irishblood-season2",
+      "previous": {
+        "d": "2027-01-18",
+        "season": "Season 2",
+        "status": "Confirmed",
+        "url": "https://www.amcglobalmedia.com/2026/12/17/amc-global-medias-january-highlights-include-mayfair-witches-salem-coven-irish-blood-mama-june-and-more/"
+      },
+      "season": "Season 2",
+      "date": "2027-01-18",
+      "src": "AMC Global Media",
+      "url": "https://www.amcglobalmedia.com/2026/12/15/the-gripping-second-season-of-acorn-tvs-hit-mystery-drama-irish-blood-starring-and-executive-produced-by-alicia-silverstone-premiering-monday-january-1/"
+    }
+  ],
+  "note": "Official source announcements checked; all three are scheduled new-season debuts."
+}

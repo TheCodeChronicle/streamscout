@@ -106,3 +106,7 @@ No release dates changed in this batch. No paid services added.
 - Integrated forgiving search, accent folding, word-order independence, typo tolerance, recorded cast and alternate title search, evidence links and a bilingual evidence-recorded indicator. Indicator does not independently certify source authenticity.
 - Added two browser regression tests; cache version 4.8. All 532 source records unchanged; uploaded data additions and evidence claims remain pending source validation.
 - CI and Render deployment pending.
+
+## Patch research integration — primary-source batch
+- Official Netflix Tudum, Peacock and AMC Global Media announcements checked. Three existing records updated with structured evidence; The Traitors corrected from Season 6/year-only to Season 5/January 14, 2027. No new rows or deletions.
+- Prior interface build 7369b4e live; data QA 52063321407 and browser QA 52063321409 passed. New build tests and deployment pending.

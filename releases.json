@@ -1210,10 +1210,19 @@
       "kind": "Returning",
       "season": "Season 2",
       "syn": "Synopsis not yet released.",
-      "status": "Reported",
-      "src": "What’s on Netflix release calendar",
-      "url": "https://www.whats-on-netflix.com/coming-soon/calendar/",
-      "v": "2026-11-30"
+      "status": "Confirmed",
+      "src": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/3-body-problem-renewed",
+      "v": "2026-12-27",
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-14",
+        "originalService": "Netflix",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/3-body-problem-renewed",
+        "sourceName": "Netflix Tudum",
+        "verifiedOn": "2026-12-27",
+        "note": "Official provider announcement establishes scheduled debut of this new season; actual future availability not yet established."
+      }
     },
     {
       "id": "nf-what-s-your-plot-twist-with-harlan-coben",
@@ -2272,21 +2281,31 @@
       "id": "peacock-the-traitors",
       "t": "The Traitors",
       "s": "Peacock",
-      "d": "2027",
-      "dp": "year",
+      "d": "2027-01-14",
+      "dp": "exact",
       "type": "Series",
       "genre": "Reality competition",
       "kind": "Returning",
-      "season": "Season 6",
-      "syn": "Synopsis not yet released. Listed as upcoming on JustWatch with no date shown.",
+      "season": "Season 5",
+      "syn": "A new season of the Peacock reality competition hosted by Alan Cumming.",
       "status": "Confirmed",
       "stage": "Announced",
       "src": "Peacock",
-      "url": "https://www.peacocktv.com/blog/peacock-fall-2026-schedule-complete-list-of-shows",
-      "v": "2026-12-05",
+      "url": "https://www.peacocktv.com/blog/the-traitors-season-5-schedule-episode-time",
+      "v": "2026-12-27",
       "history": [
-        "2026-12-05: TBD → 2027"
-      ]
+        "2026-12-05: TBD → 2027",
+        "2026-12-27: Season 6 2027 → Season 5 2027-01-14 (official source correction)"
+      ],
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-14",
+        "originalService": "Peacock",
+        "sourceUrl": "https://www.peacocktv.com/blog/the-traitors-season-5-schedule-episode-time",
+        "sourceName": "Peacock",
+        "verifiedOn": "2026-12-27",
+        "note": "Official provider announcement establishes scheduled debut of this new season; actual future availability not yet established."
+      }
     },
     {
       "id": "netflix-mega-verse",
@@ -9245,9 +9264,19 @@
       "status": "Confirmed",
       "stage": "Announced",
       "src": "AMC Global Media",
-      "url": "https://www.amcglobalmedia.com/2026/12/17/amc-global-medias-january-highlights-include-mayfair-witches-salem-coven-irish-blood-mama-june-and-more/",
-      "v": "2026-12-26",
-      "added": "2026-12-26"
+      "url": "https://www.amcglobalmedia.com/2026/12/15/the-gripping-second-season-of-acorn-tvs-hit-mystery-drama-irish-blood-starring-and-executive-produced-by-alicia-silverstone-premiering-monday-january-1/",
+      "v": "2026-12-27",
+      "added": "2026-12-26",
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-18",
+        "originalService": "Acorn TV",
+        "sourceUrl": "https://www.amcglobalmedia.com/2026/12/15/the-gripping-second-season-of-acorn-tvs-hit-mystery-drama-irish-blood-starring-and-executive-produced-by-alicia-silverstone-premiering-monday-january-1/",
+        "sourceName": "AMC Global Media",
+        "verifiedOn": "2026-12-27",
+        "note": "Official provider announcement establishes scheduled debut of this new season; actual future availability not yet established."
+      },
+      "episodeCount": 6
     },
     {
       "id": "amc27-acorntv-midsomermurders-season26",
