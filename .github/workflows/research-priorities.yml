@@ -1,6 +1,8 @@
 name: StreamScout research priorities
 on:
   workflow_dispatch:
+  push:
+    paths: ['premiere_review.py','tests/premiere_review_qa.py','.github/workflows/research-priorities.yml']
   schedule:
     - cron: '15 13 * * 1'
 permissions:
@@ -16,8 +18,12 @@ jobs:
           python-version: '3.12'
       - run: python validate_releases.py
       - run: python research_priorities.py
+      - run: python tests/premiere_review_qa.py
+      - run: python premiere_review.py
       - uses: actions/upload-artifact@v4
         with:
           name: research-priorities
-          path: research-priorities.json
+          path: |
+            research-priorities.json
+            premiere-review.json
           retention-days: 30

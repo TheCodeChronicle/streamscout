@@ -89,3 +89,8 @@ No release dates changed in this batch. No paid services added.
 - Premiere-only data and SEO CI passed; browser/deployment pending at inspection.
 - Base release identity takes precedence over stale cross-platform cache; saved duplicate watchlist IDs migrate to consolidated records. Same-date platform notes shown in details.
 - Added browser regression test for stale catalog data, cross-platform duplicate cache and watchlist migration. New tests pending.
+
+## Original premiere evidence review
+- Prior premiere regression build b14200b live; data and browser QA passed (52054880672, 52054880662).
+- Added explicit optional premiereEvidence contract and non-mutating prioritized review artifact. Confirmed release date is not evidence of first streaming debut. Added unit tests and workflow integration.
+- No release records or confidence labels changed. Actual source verification remains outstanding; new workflow execution pending.
