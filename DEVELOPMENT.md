@@ -1,0 +1,18 @@
+# StreamScout development ledger
+
+Baseline: December 26, 2026. Production: https://streamscout-c56u.onrender.com/
+
+| Build | Status | Evidence / next action |
+|---|---|---|
+| SS-01 / SS-08 | Implemented, browser QA pending | c7c5a8a: retain historical records, service-aware sync |
+| SS-02 / SS-03 | Research pending | 501 source records, 194 undated, 150 dated 2027 |
+| SS-04 | Existing build enrichment | Verify deployed poster coverage; repository has no stored posters |
+| SS-05 | Audited | 24 of 35 supported services have records; research remaining 11 |
+| SS-07 | Validation workflow added; release research separate | Daily read-only quality check; preserve external weekly research task |
+| SS-09–SS-11 | Existing partial features | Calendar, watchlist, preferences and grid/list exist; regression testing needed |
+| SS-12–SS-15 | Partial / pending | Basic SEO metadata and sitemap; pricing, title pages and secure owner dashboard pending |
+| SS-16 | Pending full audit | Do not activate monetization until data and artwork licenses verified |
+| SS-17–SS-21 | Pending / partial | PWA exists; offline feed parity fixed; bilingual, performance and production QA remain |
+| SS-22 | Initialized | Update this ledger with actual commit and deployment evidence |
+
+No release dates changed in this batch. No paid services added.

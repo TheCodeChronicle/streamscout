@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://streamscout-c56u.onrender.com/sitemap.xml

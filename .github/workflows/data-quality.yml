@@ -1,0 +1,21 @@
+name: StreamScout data quality
+on:
+  push:
+    paths: ['releases.json', 'index.html', 'validate_releases.py', '.github/workflows/data-quality.yml']
+  pull_request:
+    paths: ['releases.json', 'index.html', 'validate_releases.py']
+  workflow_dispatch:
+  schedule:
+    - cron: '30 12 * * *'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python validate_releases.py
