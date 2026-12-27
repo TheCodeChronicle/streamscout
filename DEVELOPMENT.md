@@ -21,3 +21,8 @@ No release dates changed in this batch. No paid services added.
 - Added 24 platform-specific January availability records, refreshed 11 existing records using official provider schedules.
 - Preserved existing IDs and date-change history. No deletes. 0 potentially matching entries deferred.
 - Previous CI run 52044417313 passed. New production deployment and CI pending.
+
+## Source recheck and catalog expansion
+- Reopened five official calendars. Added 64 availability records; updated 2. Conflicting Baywatch dates flagged; existing candidates preserved.
+- Improved artwork matching using original release year, larger backdrops, and independent fallback when TMDB unavailable.
+- Previous validation run 52044742835 passed. New CI and deployment pending.

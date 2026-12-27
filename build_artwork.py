@@ -22,11 +22,11 @@ def api(path,params=None):
 def image(path):
     return "https://image.tmdb.org/t/p/w500"+path if isinstance(path,str) and re.fullmatch(r"/[a-zA-Z0-9_.-]+",path) else None
 def main():
-    if not token:
-        print("Artwork skipped: TMDB_API_TOKEN is not configured."); return
-    try:
-        if not api("configuration"): print("Artwork skipped: TMDB unavailable."); return
-    except PermissionError: print("Artwork skipped: TMDB authentication rejected."); return
+    tmdb_ready=False
+    if token:
+        try: tmdb_ready=bool(api("configuration"))
+        except PermissionError: print("TMDB authentication rejected; using independent fallback.")
+    if not tmdb_ready: print("TMDB unavailable; using independent fallback.")
     count=0
     season_count=0
     unmatched=[]
@@ -43,7 +43,8 @@ def main():
     def year(value):
         return int(value[:4]) if isinstance(value,str) and re.match(r"^\d{4}",value) else None
     def date_ok(x,m,y):
-        a=year(x.get("d")); b=year(y.get("release_date") or y.get("first_air_date"))
+        a=x.get("originalYear") or year(x.get("d")); b=year(y.get("release_date") or y.get("first_air_date"))
+        if x.get("originalYear") and b and a!=b: return False
         if a and b and (m=="movie" or x.get("kind")=="New") and abs(a-b)>1: return False
         return True
     def get_candidates(x,m):
@@ -75,7 +76,7 @@ def main():
         scored.sort(key=lambda v:v[0],reverse=True)
         if scored and (len(scored)==1 or scored[0][0]>scored[1][0]): return scored[0][1:]
         return None
-    for x in db["titles"]:
+    for x in db["titles"] if tmdb_ready else []:
         if x.get("poster"): continue
         typ=x.get("type")
         if typ not in ("Movie","Series","Documentary","Special"): continue
@@ -108,6 +109,7 @@ def main():
                 continue
             x.update(poster=poster,artworkSource="TMDB",artworkScope=scope,tmdbId=y["id"],tmdbType=m)
             backdrop=image(y.get("backdrop_path"))
+            if backdrop: backdrop=backdrop.replace("/w500/","/w1280/")
             if backdrop: x["backdrop"]=backdrop
             # Search results already contain vote data; suppress tiny samples.
             if y.get("vote_count",0)>=10 and isinstance(y.get("vote_average"),(int,float)):
