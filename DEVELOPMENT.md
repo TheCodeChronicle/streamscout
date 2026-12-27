@@ -49,3 +49,9 @@ No release dates changed in this batch. No paid services added.
 - Added optional local-only subscription calculator with monthly/annual billing, favorite-service loading, alternative total comparison and incomplete-price warnings. No provider prices asserted.
 - Added weekly read-only research report workflow with downloadable artifact. No automatic release modifications.
 - New browser tests and deployment pending.
+
+## SS-28 / SS-29 / SS-34 — localization foundation and accessibility
+- Prior calculator CI 52049416451 passed; Render build still in progress when inspected.
+- Added English/Spanish interface toggle, localized release dates, persisted preferences, light theme, focus indicators, search skip link, accessible filter labels and mobile layout refinements.
+- Spanish translation is partial: dynamic messages, source text and synopses remain English. Browser QA pending.
+- Corrected budget comparison sign and wording. No release data changed.
