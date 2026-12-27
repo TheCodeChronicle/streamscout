@@ -31,3 +31,9 @@ No release dates changed in this batch. No paid services added.
 - Migrated 26 Apple TV+ records to Apple TV; retained legacy names and IDs. Apple official naming: https://www.apple.com/tv-pr/about/.
 - Legacy cached data, imports and saved service preferences normalize Apple TV+ and Max. No release dates or confidence statuses changed.
 - Strengthened validation to compare full embedded and source feed contents. CI and deployment pending.
+
+## SS-24 / SS-31 — January coverage and research queue
+- Prior SS-23 deployment live; CI 52046221498 passed.
+- Added 9 records and refreshed 1 using AMC's December 17 official calendar. 0 identity conflicts deferred.
+- Added research queue for undated titles and empty services. BET+ retirement candidate documented, not automatically merged.
+- Live artwork report inaccessible via public browsing; no coverage claim. New CI/deployment pending.

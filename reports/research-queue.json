@@ -1,0 +1,1192 @@
+{
+  "date": "2026-12-26",
+  "source": "https://www.amcglobalmedia.com/2026/12/17/amc-global-medias-january-highlights-include-mayfair-witches-salem-coven-irish-blood-mama-june-and-more/",
+  "added": [
+    "amc27-amc-thewalkingdead-seasons111",
+    "amc27-amc-thestuntdriver-title",
+    "amc27-amc-blueplanetiii-title",
+    "amc27-sundancenow-jimmythedemons-title",
+    "amc27-sundancenow-unioncounty-title",
+    "amc27-acorntv-irishblood-season2",
+    "amc27-acorntv-midsomermurders-season26",
+    "amc27-acorntv-dirtybusiness-title",
+    "amc27-acorntv-detectivebuonvino-title"
+  ],
+  "updated": [
+    "ss-giant-ojosama"
+  ],
+  "review": [],
+  "emptyPlatforms": [
+    "Kanopy",
+    "Pluto TV",
+    "Plex",
+    "BET+",
+    "CuriosityStream",
+    "Fubo",
+    "Philo",
+    "Sling",
+    "YouTube TV",
+    "Wonder Project"
+  ],
+  "undated": [
+    {
+      "id": "nf-aooad2",
+      "title": "All of Us Are Dead",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/news/all-of-us-are-dead-season-2-filming-ends-february-2026-everything-else-we-know-so-far"
+    },
+    {
+      "id": "nf-assassin-s-creed",
+      "title": "Assassin’s Creed",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-other-worlds-a-stranger-things-adventure",
+      "title": "Other Worlds: A Stranger Things Adventure",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-the-corrections",
+      "title": "The Corrections",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-scooby-doo-origins",
+      "title": "Scooby-Doo: Origins",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-physical-100-usa",
+      "title": "Physical 100: USA",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-minecraft-animated-series",
+      "title": "Minecraft Animated Series",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-charlie-brooker-s-blackmere",
+      "title": "Charlie Brooker’s Blackmere",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-city-hunter-2",
+      "title": "City Hunter 2",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-good-sex",
+      "title": "Good Sex",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-icebreaker",
+      "title": "Icebreaker",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/calendar/"
+    },
+    {
+      "id": "nf-hunting-gary-glitter",
+      "title": "Hunting Gary Glitter",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-love-is-blind",
+      "title": "Love Is Blind",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-nobody-wants-this",
+      "title": "Nobody Wants This",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "nf-the-mothers-of-penguins",
+      "title": "The Mothers of Penguins",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-hollywood-arts",
+      "title": "Hollywood Arts",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-money-trap",
+      "title": "Money Trap",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-minimum-wage",
+      "title": "Minimum Wage",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-a-couple-of-lies",
+      "title": "A Couple of Lies",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-did-someone-happen-to-mention-me-",
+      "title": "Did Someone Happen to Mention Me?",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-fading-grandeur",
+      "title": "Fading Grandeur",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-the-new-stanford-prison-experiment",
+      "title": "The New Stanford Prison Experiment",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-balaraw-blood-island",
+      "title": "Balaraw: Blood Island",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-akka",
+      "title": "Akka",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-the-storm",
+      "title": "The Storm",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-seriously-single-too",
+      "title": "Seriously Single Too",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-possible-love",
+      "title": "Possible Love",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-the-disciple-a-wu-tang-fable",
+      "title": "The Disciple: A Wu-Tang Fable",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-norm-the-tale-of-norm-macdonald",
+      "title": "Norm: The Tale of Norm Macdonald",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-paralyzed-by-hope-the-maria-bamford-story",
+      "title": "Paralyzed by Hope: The Maria Bamford Story",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-zainab-johnson-toxically-optimistic",
+      "title": "Zainab Johnson: Toxically Optimistic",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-the-mosquito-bowl",
+      "title": "The Mosquito Bowl",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "nf-surviving-hurricane-otis",
+      "title": "Surviving Hurricane Otis",
+      "service": "Netflix",
+      "source": "https://www.justwatch.com/us/provider/netflix/upcoming"
+    },
+    {
+      "id": "disney-high-potential",
+      "title": "High Potential",
+      "service": "Disney+",
+      "source": "https://www.justwatch.com/us/provider/disney-plus/upcoming"
+    },
+    {
+      "id": "disney-death-stranding-isolations",
+      "title": "Death Stranding Isolations",
+      "service": "Disney+",
+      "source": "https://www.justwatch.com/us/provider/disney-plus/upcoming"
+    },
+    {
+      "id": "disney-star-wars-young-jedi-adventures-shorts",
+      "title": "Star Wars: Young Jedi Adventures Shorts",
+      "service": "Disney+",
+      "source": "https://www.justwatch.com/us/provider/disney-plus/upcoming"
+    },
+    {
+      "id": "hbomax-dune-prophecy",
+      "title": "Dune: Prophecy",
+      "service": "HBO Max",
+      "source": "https://www.justwatch.com/us/provider/hbo-max/upcoming"
+    },
+    {
+      "id": "hbomax-the-gilded-age",
+      "title": "The Gilded Age",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "hbomax-true-detective",
+      "title": "True Detective",
+      "service": "HBO Max",
+      "source": "https://www.justwatch.com/us/provider/hbo-max/upcoming"
+    },
+    {
+      "id": "hbomax-city-of-god-the-fight-rages-on",
+      "title": "City of God: The Fight Rages On",
+      "service": "HBO Max",
+      "source": "https://www.justwatch.com/us/provider/hbo-max/upcoming"
+    },
+    {
+      "id": "hbomax-kordell-stewart-slash-burn",
+      "title": "Kordell Stewart / Slash & Burn",
+      "service": "HBO Max",
+      "source": "https://www.justwatch.com/us/provider/hbo-max/upcoming"
+    },
+    {
+      "id": "starz-the-divergent-series-ascendant",
+      "title": "The Divergent Series: Ascendant",
+      "service": "STARZ",
+      "source": "https://www.releases.com/calendar/tv-series_starz/tba?from=Dates"
+    },
+    {
+      "id": "starz-one-percent",
+      "title": "One Percent",
+      "service": "STARZ",
+      "source": "https://www.releases.com/calendar/tv-series_starz/tba?from=Dates"
+    },
+    {
+      "id": "starz-intercepted",
+      "title": "Intercepted",
+      "service": "STARZ",
+      "source": "https://www.releases.com/calendar/tv-series_starz/tba?from=Dates"
+    },
+    {
+      "id": "starz-power-book-v-influence",
+      "title": "Power Book V: Influence",
+      "service": "STARZ",
+      "source": "https://www.releases.com/calendar/tv-series_starz/tba?from=Dates"
+    },
+    {
+      "id": "ss-the-beast-in-me",
+      "title": "The Beast in Me",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-tyler-perry-s-beauty-in-black",
+      "title": "Tyler Perry's Beauty in Black",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-big-mistakes",
+      "title": "Big Mistakes",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-black-mirror",
+      "title": "Black Mirror",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-body",
+      "title": "The Body",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-crew-girl",
+      "title": "Crew Girl",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-dept-q",
+      "title": "Dept. Q",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-a-different-world",
+      "title": "A Different World",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-diplomat",
+      "title": "The Diplomat",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-finding-her-edge",
+      "title": "Finding Her Edge",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-forever",
+      "title": "Forever",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-four-seasons",
+      "title": "The Four Seasons",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-free-bert",
+      "title": "Free Bert",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-gentlemen",
+      "title": "The Gentlemen",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-house-of-guinness",
+      "title": "House of Guinness",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-hunting-wives",
+      "title": "The Hunting Wives",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-legends",
+      "title": "Legends",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-lincoln-lawyer",
+      "title": "The Lincoln Lawyer",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-little-house-on-the-prairie",
+      "title": "Little House on the Prairie",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-my-life-with-the-walter-boys",
+      "title": "My Life With the Walter Boys",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-nemesis",
+      "title": "Nemesis",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-running-point",
+      "title": "Running Point",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-tires",
+      "title": "Tires",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-untamed",
+      "title": "Untamed",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-watcher",
+      "title": "The Watcher",
+      "service": "Netflix",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-buccaneers",
+      "title": "The Buccaneers",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-for-all-mankind",
+      "title": "For All Mankind",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-foundation",
+      "title": "Foundation",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-imperfect-women",
+      "title": "Imperfect Women",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-margo-s-got-money-troubles",
+      "title": "Margo's Got Money Troubles",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-maximum-pleasure-guaranteed",
+      "title": "Maximum Pleasure Guaranteed",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-murderbot",
+      "title": "Murderbot",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-platonic",
+      "title": "Platonic",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-pluribus",
+      "title": "Pluribus",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-severance",
+      "title": "Severance",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-shrinking",
+      "title": "Shrinking",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-slow-horses",
+      "title": "Slow Horses",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-ted-lasso",
+      "title": "Ted Lasso",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-widow-s-bay",
+      "title": "Widow's Bay",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-your-friends-neighbors",
+      "title": "Your Friends & Neighbors",
+      "service": "Apple TV",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-carrie",
+      "title": "Carrie",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-chosen",
+      "title": "The Chosen",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-cross",
+      "title": "Cross",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-every-year-after",
+      "title": "Every Year After",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-fallout",
+      "title": "Fallout",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-house-of-david",
+      "title": "House of David",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-jury-duty",
+      "title": "Jury Duty",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-lord-of-the-rings-the-rings-of-power",
+      "title": "The Lord of the Rings: The Rings of Power",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-mr-mrs-smith",
+      "title": "Mr. & Mrs. Smith",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-neagley",
+      "title": "Neagley",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-reacher",
+      "title": "Reacher",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-scarpetta",
+      "title": "Scarpetta",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-sterling-point",
+      "title": "Sterling Point",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-young-sherlock",
+      "title": "Young Sherlock",
+      "service": "Prime Video",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-chair-company",
+      "title": "The Chair Company",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-house-of-the-dragon",
+      "title": "House of the Dragon",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-industry",
+      "title": "Industry",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-it-welcome-to-derry",
+      "title": "IT: Welcome to Derry",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-last-of-us",
+      "title": "The Last of Us",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-task",
+      "title": "Task",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-youth",
+      "title": "Youth",
+      "service": "HBO Max",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-carl-weber-s-the-black-hamptons",
+      "title": "Carl Weber's The Black Hamptons",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-criminal-minds",
+      "title": "Criminal Minds",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-tyler-perry-s-divorced-sistas",
+      "title": "Tyler Perry's Divorced Sistas",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-dutton-ranch",
+      "title": "Dutton Ranch",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-carl-weber-s-the-family-business",
+      "title": "Carl Weber's The Family Business",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-landman",
+      "title": "Landman",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-madison",
+      "title": "The Madison",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-mobland",
+      "title": "MobLand",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-school-spirits",
+      "title": "School Spirits",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-tulsa-king",
+      "title": "Tulsa King",
+      "service": "Paramount+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-furious",
+      "title": "Furious",
+      "service": "Hulu",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-good-american-family",
+      "title": "Good American Family",
+      "service": "Hulu",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-king-of-the-hill",
+      "title": "King of the Hill",
+      "service": "Hulu",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-paradise",
+      "title": "Paradise",
+      "service": "Hulu",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-reasonable-doubt",
+      "title": "Reasonable Doubt",
+      "service": "Hulu",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-testaments",
+      "title": "The Testaments",
+      "service": "Hulu",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-burbs",
+      "title": "The 'Burbs",
+      "service": "Peacock",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-the-five-star-weekend",
+      "title": "The Five Star Weekend",
+      "service": "Peacock",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-twisted-metal",
+      "title": "Twisted Metal",
+      "service": "Peacock",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-from",
+      "title": "FROM",
+      "service": "MGM+",
+      "source": "https://www.tvline.com/2196897/canceled-renewed-tv-shows-scorecard-premiere-dates/"
+    },
+    {
+      "id": "ss-pbspassport-the-forsytes-2",
+      "title": "The Forsytes",
+      "service": "PBS Passport",
+      "source": "https://www.pbs.org/wgbh/masterpiece/specialfeatures/shows-coming-to-masterpiece-on-pbs-in-2027-beyond/"
+    },
+    {
+      "id": "ss-pbspassport-winter-1",
+      "title": "Winter",
+      "service": "PBS Passport",
+      "source": "https://www.pbs.org/wgbh/masterpiece/specialfeatures/shows-coming-to-masterpiece-on-pbs-in-2027-beyond/"
+    },
+    {
+      "id": "ss-pbspassport-fleet-street-1",
+      "title": "Fleet Street",
+      "service": "PBS Passport",
+      "source": "https://www.pbs.org/wgbh/masterpiece/specialfeatures/shows-coming-to-masterpiece-on-pbs-in-2027-beyond/"
+    },
+    {
+      "id": "ss-crunchyroll-gachiakuta-season2",
+      "title": "Gachiakuta",
+      "service": "Crunchyroll",
+      "source": "https://www.itechguides.com/7-upcoming-anime-for-april-and-spring-2027-and-where-to-watch-them/"
+    },
+    {
+      "id": "ss-primevideo-lovemeloveme3-",
+      "title": "Love Me Love Me 3",
+      "service": "Prime Video",
+      "source": "https://www.aboutamazon.com/news/entertainment/love-me-love-me-3-prime-video"
+    },
+    {
+      "id": "ss-netflix-ageofattraction-season2",
+      "title": "Age of Attraction",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-americassweetheartsdallascowboyscheerleaders-season4",
+      "title": "America’s Sweethearts: Dallas Cowboys Cheerleaders",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-athomewiththefurys-season3",
+      "title": "At Home with the Furys",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-baddinosaurs-season2",
+      "title": "Bad Dinosaurs",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-beinggordonramsay-season2",
+      "title": "Being Gordon Ramsay",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-chefstable-season8",
+      "title": "Chef’s Table",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-devilmaycry-season3",
+      "title": "Devil May Cry",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-dubaibling-season4",
+      "title": "Dubai Bling",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-earlemeetsworld-season2",
+      "title": "Earle Meets World",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-gabbysdollhouse-season15",
+      "title": "Gabby’s Dollhouse",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-glowup-season6",
+      "title": "Glow Up",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-longstoryshort-season2",
+      "title": "Long Story Short",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-loveonthespectrum-season5",
+      "title": "Love on the Spectrum",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-outlast-season4",
+      "title": "Outlast",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-squidgamethechallenge-season3",
+      "title": "Squid Game: The Challenge",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-thecreaturecases-season8",
+      "title": "The Creature Cases",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-trashtruck-season3",
+      "title": "Trash Truck",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-alphamales-season6",
+      "title": "Alpha Males",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-badlyinlove-season2",
+      "title": "Badly in Love",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-bloodcoast-season3",
+      "title": "Blood Coast",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-bonusfamily-season5",
+      "title": "Bonus Family",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-breathless-season3",
+      "title": "Breathless",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-chiaroscuro-season2",
+      "title": "ChiaroScuro",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-criminalcode-season3",
+      "title": "Criminal Code",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-culinaryclasswars-season3",
+      "title": "Culinary Class Wars",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-delhicrime-season4",
+      "title": "Delhi Crime",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-dudes-season2",
+      "title": "Dudes",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-eliteforce-season2",
+      "title": "Elite Force",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-fameafterfame-season2",
+      "title": "Fame After Fame",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-gangsofgalicia-season3",
+      "title": "Gangs of Galicia",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-goaheadbrother-season2",
+      "title": "Go Ahead, Brother",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-gunsgulaabs-season2",
+      "title": "Guns & Gulaabs",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-heeramandithediamondbazaar-season2",
+      "title": "Heeramandi: The Diamond Bazaar",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-inthemud-season3",
+      "title": "In the Mud",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-lastsamuraistanding-season2",
+      "title": "Last Samurai Standing",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-lockupp-season2",
+      "title": "Lock Upp",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-loveisblindbrazil-season5",
+      "title": "Love Is Blind: Brazil",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-loveisblindgermany-season2",
+      "title": "Love Is Blind: Germany",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-loveisblindargentina-season2",
+      "title": "Love Is Blind: Argentina",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-marked-season2",
+      "title": "Marked",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-murdermindfully-season3",
+      "title": "Murder Mindfully",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-musafircafe-season2",
+      "title": "Musafir Cafe",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-oldmoney-season2",
+      "title": "Old Money",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-perfume-season2",
+      "title": "Perfume",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-physical100mexico-season2",
+      "title": "Physical 100: Mexico",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-roosters-season2",
+      "title": "Roosters",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-rulersoffortune-season2",
+      "title": "Rulers of Fortune",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-she-season3",
+      "title": "She",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-singlesinferno-season6",
+      "title": "Single’s Inferno",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-singlepapa-season2",
+      "title": "Single Papa",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-theasset-season2",
+      "title": "The Asset",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-theboyfriend-season2",
+      "title": "The Boyfriend",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-theeternaut-season2",
+      "title": "The Eternaut",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-themonsterofflorence-season2",
+      "title": "The Monster of Florence",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-theroyals-season2",
+      "title": "The Royals",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-thesummerhikarudied-season2",
+      "title": "The Summer Hikaru Died",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-tokyoswindlers-season2",
+      "title": "Tokyo Swindlers",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-yehkaalikaaliankhein-season2",
+      "title": "Yeh Kaali Kaali Ankhein",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-yuyuhakusho-season2",
+      "title": "YuYu Hakusho",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-wavemakers-season2",
+      "title": "Wave Makers",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/coming-soon/renewed-netflix-series-2027/"
+    },
+    {
+      "id": "ss-netflix-recordofragnarok-season4",
+      "title": "Record of Ragnarok",
+      "service": "Netflix",
+      "source": "https://www.whats-on-netflix.com/news/anime/new-anime-coming-to-netflix-in-2027/"
+    },
+    {
+      "id": "ss-disney-aquamarinetheseries",
+      "title": "Aquamarine: The Series",
+      "service": "Disney+",
+      "source": "https://abcnews.com/amp/GMA/Culture/emma-roberts-reprise-aquamarine-role-new-tv-series/story?id=138416754"
+    }
+  ],
+  "note": "Review candidates are not new release confirmations. BET+ integration into Paramount+ reported in corporate filing https://ir.paramount.com/node/73671/ixbrl-viewer; retire standalone listing only after UI compatibility review."
+}
