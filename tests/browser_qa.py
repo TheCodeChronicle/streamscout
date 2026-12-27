@@ -90,6 +90,12 @@ class BrowserTests(unittest.TestCase):
         self.assertEqual(result,["A long example title for responsive artwork","Official artwork pending",True,"true"])
         self.page.locator("#lang45").click()
         self.assertIn("Arte oficial pendiente",self.page.evaluate("fallbackArt46({t:'Example',s:'Netflix',type:'Series'})"))
+    def test_premiere_evidence_filter(self):
+        result=self.page.evaluate("""()=>{const e=document.getElementById('evidence47');e.value='recorded';const yes=list();e.value='missing';const no=list();e.value='';const all=list();return [yes.every(premiereVerified),no.every(x=>!premiereVerified(x)),yes.length+no.length===all.length]}""")
+        self.assertEqual(result,[True,True,True])
+        self.page.locator("#evidence47").select_option("recorded")
+        self.page.locator("#clr").click()
+        self.assertEqual(self.page.locator("#evidence47").input_value(),"")
     def test_mobile_and_desktop_width(self):
         for width in (320,390,768,1440):
             self.page.set_viewport_size({"width":width,"height":844})

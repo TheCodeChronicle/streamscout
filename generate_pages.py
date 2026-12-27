@@ -39,7 +39,11 @@ def generate():
             image='<img src="'+esc(poster)+'" alt="" loading="lazy">' if re.match(r"^https://(?:image\.tmdb\.org/t/p/|static\.tvmaze\.com/uploads/images/)",poster) else ""
             if not image:
                 image='<div class="seo-placeholder" role="img" aria-label="Official artwork pending"><small>'+esc(service.upper())+'</small><strong>'+esc(x["t"])+'</strong><small>'+esc(x.get("genre") or x["type"])+'</small><small>Official artwork pending</small><small>STREAMSCOUT</small></div>'
-            body='<article>'+image+'<p><strong>Recorded release:</strong> '+esc(date_label(x))+'</p><p><strong>Confidence:</strong> '+esc(x["status"])+'</p><p><strong>Format:</strong> '+esc(x["type"])+'</p><p><strong>Last verified:</strong> '+esc(x.get("v"))+'</p><p>'+source(x)+'</p><p><a href="/'+path+'/">More releases on '+esc(service)+'</a></p></article>'
+            evidence=x.get("premiereEvidence") or {}
+            evidence_url=evidence.get("sourceUrl","")
+            valid_evidence=(evidence.get("scope")=="first-us-streaming" and evidence.get("originalDate")==x.get("d") and evidence.get("originalService")==service and re.fullmatch(r"\d{4}-\d{2}-\d{2}",evidence.get("verifiedOn","")) and bool(evidence.get("sourceName")) and re.match(r"^https://",evidence_url))
+            evidence_html=('<p><strong>Original premiere evidence recorded:</strong> <a rel="noopener noreferrer" href="'+esc(evidence_url)+'">'+esc(evidence.get("sourceName"))+'</a>. Source still subject to independent review.</p>') if valid_evidence else '<p><strong>Original premiere evidence:</strong> Further source review needed.</p>'
+            body='<article>'+image+'<p><strong>Recorded release:</strong> '+esc(date_label(x))+'</p><p><strong>Confidence:</strong> '+esc(x["status"])+'</p><p><strong>Format:</strong> '+esc(x["type"])+'</p><p><strong>Last verified:</strong> '+esc(x.get("v"))+'</p>'+evidence_html+'<p>'+source(x)+'</p><p><a href="/'+path+'/">More releases on '+esc(service)+'</a></p></article>'
             schema={"@context":"https://schema.org","@type":"WebPage","name":title,"description":desc,"url":BASE+"/"+dest+"/"}
             urls.append(page(dest,title,desc,body,schema))
             items.append('<article><a href="/'+dest+'/"><strong>'+esc(x["t"])+'</strong></a><br><small>'+esc(date_label(x))+' · '+esc(x["status"])+' · '+esc(x.get("season") or x["type"])+'</small></article>')

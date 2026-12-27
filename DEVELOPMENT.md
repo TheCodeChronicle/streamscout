@@ -128,3 +128,7 @@ No release dates changed in this batch. No paid services added.
 - Responsive genre gradients and icons, full title, service label, EN/ES pending label, StreamScout branding. Compact list thumbnails and full grid posters. Poster error retries matched backdrop then falls back to placeholder. Existing lazy TVmaze replacement retained.
 - Generated title pages include labeled placeholder when no poster assigned. Artwork report distinguishes backdrop-only and placeholder candidates; no synthetic poster URLs added to feed.
 - Added browser regression test and bumped service worker cache. Deployment and test results pending.
+
+## Premiere evidence filter
+- Added all/recorded/needed filter, Spanish options, filter reset and browser regression test. Recorded means structural evidence exists; not independently certified.
+- Generated title pages display source evidence or review-needed status. No release dates or records changed. Prior premium artwork build passed data, SEO and browser workflows; production deployment pending at inspection.
