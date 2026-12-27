@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-26",
+  "added": [
+    "ss27-hulu-portraitsofdelusion-s1",
+    "ss27-hulu-baywatch-s1",
+    "ss27-hulu-themaskedsinger-s15",
+    "ss27-hulu-thefable-s2",
+    "ss27-hulu-lovethynader-s2",
+    "ss27-hulu-therealfindingnemo-s1",
+    "ss27-disney-therealfindingnemo-s1",
+    "ss27-hulu-nighttalesclub-s1",
+    "ss27-hulu-highpotential-s3",
+    "ss27-hulu-willtrent-s5",
+    "ss27-hulu-therookie-s9",
+    "ss27-hulu-therookienorth-s1",
+    "ss27-hulu-shiftinggears-s3",
+    "ss27-disney-thewarbetweenthelandandthesea-s1",
+    "ss27-disney-disneystorybook-s1",
+    "ss27-disney-lockerdiarieskiff",
+    "ss27-disney-minniesbowtoonspethotel-s2",
+    "ss27-disney-dragonstriker-s2",
+    "ss27-disney-alleyesonyou-s1",
+    "ss27-hulu-alleyesonyou-s1",
+    "ss27-paramount-canadashore",
+    "ss27-paramount-geordieshoretheroadtrip",
+    "ss27-hulu-contrabandcapture-s2",
+    "ss27-hulu-emergencyroom24hours-s6"
+  ],
+  "updated": [
+    "dp-portraits",
+    "dp-spiderman-s2",
+    "disney-ahsoka",
+    "appletv-the-wanted-man",
+    "hulu-the-spot",
+    "ss-mayor-of-kingstown",
+    "ss-the-ms-pat-show",
+    "ss-tyler-perry-s-zatima",
+    "nf-ray-gunn",
+    "nf-untold-one-giant-upset",
+    "nf-oz-pearlman-magic-of-the-mind"
+  ],
+  "conflicts": [],
+  "sources": [
+    [
+      "Disney+ Press",
+      "https://press.disneyplus.com/news/next-on-disney-plus-january-2027"
+    ],
+    [
+      "Hulu Press",
+      "https://press.hulu.com/schedule/january-2027/"
+    ],
+    [
+      "Paramount+",
+      "https://www.paramountplus.com/sneak-peak/new-on-paramount-plus/"
+    ],
+    [
+      "Apple TV Press",
+      "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/"
+    ],
+    [
+      "Netflix Tudum",
+      "https://www.netflix.com/tudum/articles/new-on-netflix?inapp=true"
+    ]
+  ],
+  "notes": [
+    "January dates are announced, not proof of actual availability.",
+    "Unverified Disney+ High Potential record retained for separate review."
+  ]
+}

@@ -16,3 +16,8 @@ Baseline: December 26, 2026. Production: https://streamscout-c56u.onrender.com/
 | SS-22 | Initialized | Update this ledger with actual commit and deployment evidence |
 
 No release dates changed in this batch. No paid services added.
+
+## December 26 — official schedule reconciliation
+- Added 24 platform-specific January availability records, refreshed 11 existing records using official provider schedules.
+- Preserved existing IDs and date-change history. No deletes. 0 potentially matching entries deferred.
+- Previous CI run 52044417313 passed. New production deployment and CI pending.
