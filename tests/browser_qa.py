@@ -1,0 +1,68 @@
+import json, os, re, unittest
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+BASE=os.getenv("STREAMSCOUT_URL","http://127.0.0.1:8765")
+class BrowserTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.p=sync_playwright().start()
+        cls.browser=getattr(cls.p,os.getenv("BROWSER","chromium")).launch()
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.p.stop()
+    def setUp(self):
+        self.context=self.browser.new_context(viewport={"width":390,"height":844})
+        self.page=self.context.new_page()
+        self.errors=[]
+        self.page.on("pageerror",lambda err:self.errors.append(str(err)))
+        # External artwork services are not required for deterministic UI testing.
+        self.context.route("**/*",lambda route:route.continue_() if route.request.url.startswith(BASE+"/") else route.abort())
+        self.page.goto(BASE+"/",wait_until="domcontentloaded")
+        self.page.locator("#cnt").wait_for()
+    def tearDown(self):
+        self.context.close()
+        self.assertEqual(self.errors,[])
+    def test_database_and_search(self):
+        data=json.loads(Path("releases.json").read_text())
+        self.assertEqual(self.page.evaluate("BASE.titles.length"),len(data["titles"]))
+        self.page.locator("#t-tbd").click()
+        self.page.locator("#q").fill("zzzz-no-such-release-zzzz")
+        self.assertEqual(self.page.locator("#list .card").count(),0)
+        self.page.locator("#clr").click()
+        self.assertGreater(self.page.locator("#list .card").count(),0)
+    def test_language_theme_and_filter(self):
+        self.page.locator("#lang45").click()
+        self.assertEqual(self.page.locator("html").get_attribute("lang"),"es")
+        self.assertEqual(self.page.locator("#t-cal").inner_text(),"Calendario de estrenos")
+        self.page.locator("#ft").select_option("Movie")
+        self.page.locator("#theme45").click()
+        self.assertEqual(self.page.locator("html").get_attribute("data-theme"),"light")
+        self.page.reload(wait_until="domcontentloaded")
+        self.assertEqual(self.page.locator("html").get_attribute("lang"),"es")
+        self.assertEqual(self.page.locator("html").get_attribute("data-theme"),"light")
+        self.page.locator("#lang45").click()
+        self.assertEqual(self.page.locator("#t-cal").inner_text(),"Release Calendar")
+    def test_calculator(self):
+        self.page.locator("#budgetToggle41").click()
+        self.page.locator("#budgetAdd41").click()
+        self.page.locator("#budgetRows41 input[type=number]").first.fill("10")
+        self.page.locator("#budgetAdd41").click()
+        self.page.locator("#budgetRows41 input[type=number]").nth(1).fill("60")
+        self.page.locator("#budgetRows41 select").nth(1).select_option("year")
+        self.assertEqual(self.page.locator("#budgetMonth41").inner_text(),"$15.00")
+        self.assertEqual(self.page.locator("#budgetYear41").inner_text(),"$180.00")
+        self.page.locator("#budgetAlt41").fill("12")
+        self.assertIn("$36.00",self.page.locator("#budgetDiff41").inner_text())
+    def test_watchlist(self):
+        self.page.locator("#t-tbd").click()
+        self.page.locator("#list .hd").first.click()
+        self.page.locator("#list .card.open [data-w]").click()
+        self.page.locator("#t-wl").click()
+        self.assertEqual(self.page.locator("#list .card").count(),1)
+    def test_mobile_and_desktop_width(self):
+        for width in (320,390,768,1440):
+            self.page.set_viewport_size({"width":width,"height":844})
+            self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"),width+2)
+if __name__=="__main__": unittest.main()

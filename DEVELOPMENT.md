@@ -55,3 +55,8 @@ No release dates changed in this batch. No paid services added.
 - Added English/Spanish interface toggle, localized release dates, persisted preferences, light theme, focus indicators, search skip link, accessible filter labels and mobile layout refinements.
 - Spanish translation is partial: dynamic messages, source text and synopses remain English. Browser QA pending.
 - Corrected budget comparison sign and wording. No release data changed.
+
+## SS-34 — automated browser acceptance
+- Bilingual build deployed live; data CI 52049670452 passed.
+- Added Chromium and WebKit browser test matrix covering search, language/theme persistence, calculator arithmetic, watchlist and viewport widths. External artwork requests blocked in deterministic test environment.
+- Browser workflow execution pending; local static-server checks do not substitute for production or physical iOS testing.
