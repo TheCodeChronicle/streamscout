@@ -123,3 +123,8 @@ No release dates changed in this batch. No paid services added.
 - Added original production years for five previously identified ambiguous series: One Piece live action, The Rookie, Industry, The White Lotus and the US Masked Singer. No premiere dates changed. Require matching original year when present.
 - Added read-only weekly production artwork HTTP/content-type audit; bounded feed, restricted image hosts, no redirects, four workers. Does not delete images or establish dimensions/licensing.
 - 533 records preserved, 13 structured evidence records. New CI/deployment and recovery counts pending.
+
+## Premium placeholder artwork (approved design)
+- Responsive genre gradients and icons, full title, service label, EN/ES pending label, StreamScout branding. Compact list thumbnails and full grid posters. Poster error retries matched backdrop then falls back to placeholder. Existing lazy TVmaze replacement retained.
+- Generated title pages include labeled placeholder when no poster assigned. Artwork report distinguishes backdrop-only and placeholder candidates; no synthetic poster URLs added to feed.
+- Added browser regression test and bumped service worker cache. Deployment and test results pending.

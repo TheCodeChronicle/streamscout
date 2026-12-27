@@ -85,6 +85,11 @@ class BrowserTests(unittest.TestCase):
         result=self.page.evaluate("""()=>{const row=BASE.titles.find(x=>premiereVerified(x));const c=JSON.parse(JSON.stringify(BASE));c.titles.forEach(x=>delete x.premiereEvidence);localStorage.setItem(STORE,JSON.stringify(c));return row.id}""")
         self.page.reload(wait_until="domcontentloaded")
         self.assertTrue(self.page.evaluate("id=>premiereVerified(DB.titles.find(x=>x.id===id))",result))
+    def test_premium_artwork_placeholder(self):
+        result=self.page.evaluate("""()=>{const x={id:'test-art',t:'A long example title for responsive artwork',s:'Disney+',genre:'Animation',type:'Series'};const holder=document.createElement('div');holder.innerHTML=poster(x);return [holder.querySelector('.art46 b').textContent,holder.querySelector('.artPending46').textContent,!!holder.querySelector('svg'),holder.querySelector('.art46').dataset.long]}""")
+        self.assertEqual(result,["A long example title for responsive artwork","Official artwork pending",True,"true"])
+        self.page.locator("#lang45").click()
+        self.assertIn("Arte oficial pendiente",self.page.evaluate("fallbackArt46({t:'Example',s:'Netflix',type:'Series'})"))
     def test_mobile_and_desktop_width(self):
         for width in (320,390,768,1440):
             self.page.set_viewport_size({"width":width,"height":844})

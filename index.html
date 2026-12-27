@@ -268,4 +268,57 @@ const priorFmt=fmt;fmt=function(x){if(lang!=='es')return priorFmt(x);if(!x.d)ret
 const prior=render;render=function(){prior();apply()};['q','ft','fy','fs','fk'].forEach(i=>$(i).oninput=render);
 const budget=new MutationObserver(()=>translate(document.getElementById('budgetRows41')));budget.observe(document.getElementById('budgetRows41'),{childList:true});apply();render();
 })();
+</script><style>/* Premium fallback artwork: compact thumbnails and complete grid posters. */
+.art46{box-sizing:border-box;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;text-align:center;color:#fff;background:radial-gradient(ellipse at 8% 0%,hsl(var(--artHue) 48% 42%),transparent 68%),linear-gradient(150deg,hsl(var(--artHue) 45% 24%),#101725);border:1px solid #ffffff26;box-shadow:inset 0 1px 0 #ffffff15;padding:5px;container-type:inline-size}
+.art46 .artService46{font-size:6px;font-weight:800;letter-spacing:.06em;line-height:1.1;overflow-wrap:anywhere}
+.art46 svg{width:22px;height:22px;flex-shrink:0;stroke:#e9efff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.art46 b,.art46 .artGenre46,.art46 .artBrand46{display:none}
+.art46 .artPending46{font-size:6px;line-height:1.1;color:#e4eaf5}
+#list.grid34 .art46{aspect-ratio:2/3;max-height:300px;height:auto;width:100%;padding:8%;gap:3%;justify-content:space-between;border-radius:12px}
+#list.grid34 .art46 .artService46{font-size:clamp(9px,8cqi,15px)}
+#list.grid34 .art46 svg{width:24%;height:auto;aspect-ratio:1;max-height:22%}
+#list.grid34 .art46 b{display:block;font-size:clamp(9px,13cqi,24px);line-height:1.12;overflow-wrap:anywhere;padding:0;max-width:100%;font-weight:800}
+#list.grid34 .art46[data-long="true"] b{font-size:clamp(8px,8cqi,15px)}
+#list.grid34 .art46[data-verylong="true"] b{font-size:clamp(7px,6cqi,12px)}
+#list.grid34 .art46 .artGenre46{display:block;font-size:clamp(7px,6cqi,11px);letter-spacing:.09em;color:#dbe3f3;text-transform:uppercase}
+#list.grid34 .art46 .artPending46{width:100%;border-top:1px solid #ffffff40;padding-top:5%;font-size:clamp(7px,6cqi,11px);line-height:1.2}
+#list.grid34 .art46 .artBrand46{display:block;font-size:clamp(7px,6cqi,11px);font-weight:800;letter-spacing:.12em}
+.artFrame46{position:relative;display:block;overflow:hidden}
+.artFrame46>img{width:100%;height:100%;object-fit:cover;display:block}
+.artFrame46 .artBadge46{position:absolute;bottom:0;left:0;right:0;background:#0b1220e8;color:#fff;font-size:7px;padding:3px;text-align:center}
+#list.grid34 .artFrame46 .artBadge46{font-size:10px}
+</style><script>
+function fallbackArt46(x){
+ const genre=String(x.genre||x.type||'Series'),g=genre.toLowerCase(),title=String(x.t||''), service=String(x.s||'');
+ let color=220,shape='<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>';
+ if(/anim|family|kids/.test(g)){color=164;shape='<rect x="3" y="10" width="8" height="10" rx="1"/><rect x="12" y="3" width="8" height="7" rx="1"/><rect x="12" y="12" width="8" height="8" rx="1"/>';}
+ else if(/music/.test(g)){color=225;shape='<path d="M9 18V5l11-2v12M9 8l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/>';}
+ else if(/document|nature/.test(g)){color=170;shape='<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>';}
+ else if(/sci.fi|fantasy/.test(g)){color=245;shape='<circle cx="12" cy="12" r="6"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-35 12 12)"/>';}
+ else if(/comedy/.test(g)){color=32;shape='<circle cx="12" cy="12" r="9"/><path d="M8 14q4 5 8 0M8 9h.1M16 9h.1"/>';}
+ else if(/mystery|thriller|crime/.test(g)){color=280;shape='<circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/>';}
+ else if(/drama/.test(g)){color=223;shape='<rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 9V4h18v5M7 4l4 5M14 4l4 5"/>';}
+ if(service==='Disney+')color=233;
+ const es=document.documentElement.lang==='es',pending=es?'Arte oficial pendiente':'Official artwork pending';
+ return '<span class="cover art34 art46" data-long="'+(title.length>35)+'" data-verylong="'+(title.length>70)+'" style="--artHue:'+color+'" role="img" aria-label="'+esc(title+' — '+pending)+'"><span class="artService46">'+esc(service.toUpperCase())+'</span><svg viewBox="0 0 24 24" aria-hidden="true">'+shape+'</svg><b>'+esc(title)+'</b><span class="artGenre46">'+esc(genre)+'</span><span class="artPending46">'+pending+'</span><span class="artBrand46">STREAMSCOUT</span></span>';
+}
+function artFailure46(el){
+ const x=DB.titles.find(v=>v.id===el.dataset.artId46);
+ if(!x)return;
+ const frame=el.closest('.artFrame46')||el;
+ if(el.dataset.kind46==='poster'&&trustedArtwork(x.backdrop)){frame.outerHTML=providerArt46(x,true);return;}
+ frame.outerHTML=fallbackArt46(x);
+}
+function providerArt46(x,backdrop){
+ const u=backdrop?x.backdrop:x.poster;
+ if(!trustedArtwork(u))return fallbackArt46(x);
+ const tag=backdrop?(document.documentElement.lang==='es'?'Imagen promocional':'Promotional image'):'';
+ return '<span class="cover artFrame46"><img loading="lazy" alt="" data-art-id46="'+esc(x.id)+'" data-kind46="'+(backdrop?'backdrop':'poster')+'" src="'+safeURL(u)+'" onerror="artFailure46(this)">'+(tag?'<span class="artBadge46">'+tag+'</span>':'')+'</span>';
+}
+poster=function(x){
+ if(trustedArtwork(x.poster))return providerArt46(x,false);
+ if(trustedArtwork(x.backdrop))return providerArt46(x,true);
+ return fallbackArt46(x).replace('class="cover art34 art46"',(x.type==='Series'?'data-art37="'+esc(x.id)+'" ':'')+'class="cover art34 art46"');
+};
+render();
 </script></body></html>

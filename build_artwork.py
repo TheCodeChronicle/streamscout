@@ -205,6 +205,8 @@ def main():
         row["poster"]+=bool(x.get("poster"))
         row["backdrop"]+=bool(x.get("backdrop"))
     report={"total":len(db["titles"]),"matched":sum(bool(x.get("poster")) for x in db["titles"]),"season_specific":sum(x.get("artworkScope")=="season" and bool(x.get("poster")) for x in db["titles"]),"unmatched":missing,"missing_count":len(missing),"backdrop_count":sum(bool(x.get("backdrop")) for x in db["titles"]),"providers":dict(providers),"by_service":by_service,"tmdb_available":tmdb_ready,"note":"Matched means a poster URL was assigned, not that its dimensions or HTTP availability were verified."}
+    report["placeholder_candidates"]=sum(not x.get("poster") and not x.get("backdrop") for x in db["titles"])
+    report["backdrop_only"]=sum(not x.get("poster") and bool(x.get("backdrop")) for x in db["titles"])
     assert report["matched"]+report["missing_count"]==report["total"]
     for item in missing:
         print("Missing poster:",json.dumps(item,ensure_ascii=False))
