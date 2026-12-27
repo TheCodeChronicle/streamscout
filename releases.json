@@ -311,7 +311,23 @@
       "simultaneousPlatforms": [
         "Hulu"
       ],
-      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification."
+      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification.",
+      "premiereScheduleEvidence": {
+        "sourceUrl": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
+        "sourceName": "Disney official January 2027 schedule",
+        "verifiedOn": "2026-12-26",
+        "scheduledDate": "2027-01-06",
+        "note": "Season 1 original four-episode premiere January 6 on both services."
+      },
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-06",
+        "originalService": "Disney+",
+        "sourceUrl": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
+        "sourceName": "Disney official January 2027 schedule",
+        "verifiedOn": "2026-12-26",
+        "note": "Season 1 original four-episode premiere January 6 on both services."
+      }
     },
     {
       "id": "dp-spiderman-s2",
@@ -2004,7 +2020,27 @@
       "url": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
       "v": "2026-12-26",
       "added": "2026-12-26",
-      "premiereScopeNote": "Duplicate records consolidated; original premiere date and platform require source review."
+      "premiereScopeNote": "Duplicate records consolidated; original premiere date and platform require source review.",
+      "premiereScheduleEvidence": {
+        "sourceUrl": "https://abc.com/news/555def93-aaa1-481a-b981-61865c6724ba/category/1138628",
+        "sourceName": "ABC official midseason premiere schedule",
+        "verifiedOn": "2026-12-26",
+        "scheduledDate": "2027-01-06",
+        "note": "ABC season premiere January 5; ABC next-day Hulu policy and Disney January schedule establish January 6 streaming debut.",
+        "additionalSources": [
+          "https://www.detpress.com/abc/pressrelease/high-potential-to-follow-super-bowl-lxi-on-abc-and-disney/",
+          "https://press.disneyplus.com/news/next-on-disney-plus-january-2027"
+        ]
+      },
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-06",
+        "originalService": "Hulu",
+        "sourceUrl": "https://abc.com/news/555def93-aaa1-481a-b981-61865c6724ba/category/1138628",
+        "sourceName": "ABC official midseason premiere schedule",
+        "verifiedOn": "2026-12-26",
+        "note": "ABC season premiere January 5; ABC next-day Hulu policy and Disney January schedule establish January 6 streaming debut."
+      }
     },
     {
       "id": "disney-death-stranding-isolations",
@@ -8695,7 +8731,14 @@
       "simultaneousPlatforms": [
         "Disney+"
       ],
-      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification."
+      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification.",
+      "premiereScheduleEvidence": {
+        "sourceUrl": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
+        "sourceName": "Disney official January 2027 schedule",
+        "verifiedOn": "2026-12-26",
+        "scheduledDate": "2027-01-21",
+        "note": "Season 1 full-season premiere on both services January 21; independent earlier US history not established."
+      }
     },
     {
       "id": "ss27-hulu-nighttalesclub-s1",
@@ -8717,7 +8760,7 @@
       "simultaneousPlatforms": [
         "Disney+"
       ],
-      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification."
+      "premiereScopeNote": "Official Disney press schedule lists Disney+ on January 29; Disney consumer schedule also lists Hulu. Platform discrepancy requires reconciliation."
     },
     {
       "id": "ss27-hulu-willtrent-s5",
@@ -8901,7 +8944,14 @@
       "simultaneousPlatforms": [
         "Hulu"
       ],
-      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification."
+      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification.",
+      "premiereScheduleEvidence": {
+        "sourceUrl": "https://press.disneyplus.com/news/next-on-disney-plus-january-2027",
+        "sourceName": "Disney official January 2027 schedule",
+        "verifiedOn": "2026-12-26",
+        "scheduledDate": "2027-01-28",
+        "note": "Season 1 full-season premiere on both services January 28; independent earlier US history not established."
+      }
     },
     {
       "id": "ss27-paramount-canadashore",
@@ -9014,7 +9064,23 @@
       "simultaneousPlatforms": [
         "Disney+"
       ],
-      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification."
+      "premiereScopeNote": "Same-date platform announcements; shown once. Original premiere status still subject to source verification.",
+      "premiereScheduleEvidence": {
+        "sourceUrl": "https://www.detpress.com/natgeo/pressrelease/uncover-the-secrets-from-places-around-the-world-where-people-live-the-longest-lives-in-full-health-in-the-blue-zones-evolution/",
+        "sourceName": "National Geographic official premiere announcement",
+        "verifiedOn": "2026-12-26",
+        "scheduledDate": "2027-01-01",
+        "note": "Official announcement identifies January 1 premiere and Disney+/Hulu streaming."
+      },
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-01",
+        "originalService": "Hulu",
+        "sourceUrl": "https://www.detpress.com/natgeo/pressrelease/uncover-the-secrets-from-places-around-the-world-where-people-live-the-longest-lives-in-full-health-in-the-blue-zones-evolution/",
+        "sourceName": "National Geographic official premiere announcement",
+        "verifiedOn": "2026-12-26",
+        "note": "Official announcement identifies January 1 premiere and Disney+/Hulu streaming."
+      }
     },
     {
       "id": "ss27-hulu-celebrityjeopardy-s5",

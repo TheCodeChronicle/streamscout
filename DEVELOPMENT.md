@@ -94,3 +94,7 @@ No release dates changed in this batch. No paid services added.
 - Prior premiere regression build b14200b live; data and browser QA passed (52054880672, 52054880662).
 - Added explicit optional premiereEvidence contract and non-mutating prioritized review artifact. Confirmed release date is not evidence of first streaming debut. Added unit tests and workflow integration.
 - No release records or confidence labels changed. Actual source verification remains outstanding; new workflow execution pending.
+
+## Premiere source review — first batch
+- Official Disney, ABC and National Geographic sources checked. Five schedule-evidence records added; three receive structured first-premiere evidence based on explicit original/season debut announcements. Night Tales Club platform discrepancy retained for review. No dates changed or records removed. Future actual availability not verified.
+- New data/browser/SEO QA and deployment pending.
