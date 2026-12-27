@@ -43,3 +43,9 @@ No release dates changed in this batch. No paid services added.
 - Added 30-day recently released view and licensed catalog filter, removed duplicate date history, corrected research prompt to preserve cross-platform and historical entries.
 - Improved TVmaze alias matching and seven-day lookup cache (including negative results). Added WebSite structured data and social canonical metadata.
 - No release records changed; production browser verification pending.
+
+## SS-27 / SS-31 — subscription calculator and weekly research priorities
+- Previous discovery build live on Render; CI 52048258530 passed.
+- Added optional local-only subscription calculator with monthly/annual billing, favorite-service loading, alternative total comparison and incomplete-price warnings. No provider prices asserted.
+- Added weekly read-only research report workflow with downloadable artifact. No automatic release modifications.
+- New browser tests and deployment pending.
