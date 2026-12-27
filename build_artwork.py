@@ -177,7 +177,19 @@ def main():
         time.sleep(.3)
     unmatched=[u for u in unmatched if not any(x["id"]==u["id"] and x.get("poster") for x in db["titles"])]
     print("TVmaze fallback matched:",maze_count)
-    report={"total":len(db["titles"]),"matched":sum(bool(x.get("poster")) for x in db["titles"]),"season_specific":season_count,"unmatched":unmatched}
+    reasons={u["id"]:u["reason"] for u in unmatched}
+    missing=[{"id":x["id"],"title":x["t"],"service":x["s"],"type":x["type"],"reason":reasons.get(x["id"],"no matched poster" if tmdb_ready else "TMDB unavailable; fallback did not match")} for x in db["titles"] if not x.get("poster")]
+    from collections import Counter
+    providers=Counter(x.get("artworkSource","unspecified") for x in db["titles"] if x.get("poster"))
+    by_service={}
+    for x in db["titles"]:
+        row=by_service.setdefault(x["s"],{"total":0,"poster":0,"backdrop":0})
+        row["total"]+=1
+        row["poster"]+=bool(x.get("poster"))
+        row["backdrop"]+=bool(x.get("backdrop"))
+    report={"total":len(db["titles"]),"matched":sum(bool(x.get("poster")) for x in db["titles"]),"season_specific":sum(x.get("artworkScope")=="season" and bool(x.get("poster")) for x in db["titles"]),"unmatched":missing,"missing_count":len(missing),"backdrop_count":sum(bool(x.get("backdrop")) for x in db["titles"]),"providers":dict(providers),"by_service":by_service,"tmdb_available":tmdb_ready,"note":"Matched means a poster URL was assigned, not that its dimensions or HTTP availability were verified."}
+    assert report["matched"]+report["missing_count"]==report["total"]
+    print("Artwork coverage summary:",json.dumps({k:v for k,v in report.items() if k not in ("unmatched","by_service")},ensure_ascii=False))
     Path("artwork-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     temp=p.with_suffix(".tmp")
     temp.write_text(json.dumps(db,ensure_ascii=False,indent=2))

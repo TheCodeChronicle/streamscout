@@ -65,3 +65,8 @@ No release dates changed in this batch. No paid services added.
 - Browser QA 52050828837 failed before executing tests: Ubuntu 26.04 unsupported by pinned Playwright 1.51.0. Both Chromium and WebKit dependency setup failed.
 - Pinned runner to Ubuntu 24.04; browser assertions remain unchanged. New run pending.
 - Render confirmed bd493e1 live. No release data changed.
+
+## SS-25 — complete build-time artwork coverage reporting
+- Added exhaustive missing-poster inventory including non-series and TMDB-unavailable cases, per-service counts, provider breakdown, backdrop counts and reconciliation assertion.
+- Build logs now include a concise coverage summary; counts represent assigned URLs, not HTTP or resolution validation.
+- Browser runner repair in progress (52051686123). New artwork build pending.
