@@ -1,0 +1,41 @@
+{
+  "reviewed": [
+    {
+      "id": "appletv-the-wanted-man",
+      "title": "The Wanted Man",
+      "date": "2027-01-06",
+      "source": "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/"
+    },
+    {
+      "id": "appletv-neuromancer",
+      "title": "Neuromancer",
+      "date": "2027-01-22",
+      "source": "https://www.apple.com/tv-pr/news/2026/07/apple-tvs-highly-anticipated-cyberpunk-series-neuromancer-hacks-into-san-diego-comic-con-with-first-ever-teaser/"
+    },
+    {
+      "id": "appletv-prodigies",
+      "title": "Prodigies",
+      "date": "2027-02-10",
+      "source": "https://www.apple.com/tv-pr/news/2026/10/apple-tv-unveils-first-look-at-prodigies-new-romantic-comedy-series-starring-will-sharpe-and-ayo-edebiri/"
+    },
+    {
+      "id": "ss-the-morning-show",
+      "title": "The Morning Show",
+      "date": "2027-03-31",
+      "source": "https://www.apple.com/tv-pr/news/2026/12/apples-the-morning-show-to-return-for-final-season-on-march-31/"
+    },
+    {
+      "id": "appletv-wild-things",
+      "title": "Wild Things",
+      "date": "2027-04-16",
+      "source": "https://www.apple.com/tv-pr/news/2026/11/wild-things-led-by-jude-law-and-andrew-garfield-roars-onto-apple-tv-on-april-160/"
+    },
+    {
+      "id": "ss-appletv-the-choir",
+      "title": "The Choir",
+      "date": "2027",
+      "source": "https://www.apple.com/tv-pr/news/2026/10/apple-tv-announces-the-choir-a-new-comedic-drama-from-ruth-jones-and-james-corden/"
+    }
+  ],
+  "upgrades": 3
+}

@@ -2591,7 +2591,7 @@
       "status": "Confirmed",
       "src": "Apple TV Press",
       "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
-      "v": "2026-12-26",
+      "v": "2026-12-27",
       "cast": [
         "Hugh Laurie",
         "Thandiwe Newton",
@@ -2607,7 +2607,16 @@
         "frequency": "weekly",
         "finale": "2027-02-17"
       },
-      "legacyPlatform": "Apple TV+"
+      "legacyPlatform": "Apple TV+",
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-06",
+        "originalService": "Apple TV",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
+        "sourceName": "Apple TV Press",
+        "verifiedOn": "2026-12-27",
+        "note": "Official announcement of scheduled global streaming debut of this series or season; future actual availability not yet established."
+      }
     },
     {
       "id": "appletv-neuromancer",
@@ -2620,11 +2629,21 @@
       "kind": "New",
       "season": "Season 1",
       "syn": "A super-hacker (Callum Turner) and an assassin (Briana Middleton) team up for a heist against a powerful corporate dynasty. Two-episode premiere.",
-      "status": "Reported",
-      "src": "TVLine 2027 premieres list",
-      "url": "https://www.tvline.com/2332214/2027-new-tv-shows/",
-      "v": "2026-11-30",
-      "legacyPlatform": "Apple TV+"
+      "status": "Confirmed",
+      "src": "Apple TV Press",
+      "url": "https://www.apple.com/tv-pr/news/2026/07/apple-tvs-highly-anticipated-cyberpunk-series-neuromancer-hacks-into-san-diego-comic-con-with-first-ever-teaser/",
+      "v": "2026-12-27",
+      "legacyPlatform": "Apple TV+",
+      "episodeCount": 10,
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-01-22",
+        "originalService": "Apple TV",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/07/apple-tvs-highly-anticipated-cyberpunk-series-neuromancer-hacks-into-san-diego-comic-con-with-first-ever-teaser/",
+        "sourceName": "Apple TV Press",
+        "verifiedOn": "2026-12-27",
+        "note": "Official announcement of scheduled global streaming debut of this series or season; future actual availability not yet established."
+      }
     },
     {
       "id": "appletv-she-s-fine",
@@ -2654,11 +2673,21 @@
       "kind": "New",
       "season": "Season 1",
       "syn": "Two former child prodigies (Ayo Edebiri and Will Sharpe), now in their 30s, question their lifelong relationship and whether they lived up to their promise. Two-episode premiere.",
-      "status": "Reported",
-      "src": "TVLine 2027 premieres list",
-      "url": "https://www.tvline.com/2332214/2027-new-tv-shows/",
-      "v": "2026-11-30",
-      "legacyPlatform": "Apple TV+"
+      "status": "Confirmed",
+      "src": "Apple TV Press",
+      "url": "https://www.apple.com/tv-pr/news/2026/10/apple-tv-unveils-first-look-at-prodigies-new-romantic-comedy-series-starring-will-sharpe-and-ayo-edebiri/",
+      "v": "2026-12-27",
+      "legacyPlatform": "Apple TV+",
+      "episodeCount": 7,
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-02-10",
+        "originalService": "Apple TV",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/10/apple-tv-unveils-first-look-at-prodigies-new-romantic-comedy-series-starring-will-sharpe-and-ayo-edebiri/",
+        "sourceName": "Apple TV Press",
+        "verifiedOn": "2026-12-27",
+        "note": "Official announcement of scheduled global streaming debut of this series or season; future actual availability not yet established."
+      }
     },
     {
       "id": "appletv-wild-things",
@@ -2671,11 +2700,21 @@
       "kind": "New",
       "season": "Season 1",
       "syn": "The relationship between Las Vegas magicians Siegfried (Jude Law) and Roy (Andrew Garfield), leading up to their final performance.",
-      "status": "Reported",
-      "src": "TVLine 2027 premieres list",
-      "url": "https://www.tvline.com/2332214/2027-new-tv-shows/",
-      "v": "2026-11-30",
-      "legacyPlatform": "Apple TV+"
+      "status": "Confirmed",
+      "src": "Apple TV Press",
+      "url": "https://www.apple.com/tv-pr/news/2026/11/wild-things-led-by-jude-law-and-andrew-garfield-roars-onto-apple-tv-on-april-160/",
+      "v": "2026-12-27",
+      "legacyPlatform": "Apple TV+",
+      "episodeCount": 7,
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-04-16",
+        "originalService": "Apple TV",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/wild-things-led-by-jude-law-and-andrew-garfield-roars-onto-apple-tv-on-april-160/",
+        "sourceName": "Apple TV Press",
+        "verifiedOn": "2026-12-27",
+        "note": "Official announcement of scheduled global streaming debut of this series or season; future actual availability not yet established."
+      }
     },
     {
       "id": "primevideo-criminal",
@@ -4231,11 +4270,21 @@
       "status": "Confirmed",
       "src": "Apple TV Press",
       "url": "https://www.apple.com/tv-pr/news/2026/12/apples-the-morning-show-to-return-for-final-season-on-march-31/",
-      "v": "2026-12-05",
+      "v": "2026-12-27",
       "history": [
         "2026-12-05: 2027 → 2027-03-31"
       ],
-      "legacyPlatform": "Apple TV+"
+      "legacyPlatform": "Apple TV+",
+      "episodeCount": 10,
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027-03-31",
+        "originalService": "Apple TV",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/12/apples-the-morning-show-to-return-for-final-season-on-march-31/",
+        "sourceName": "Apple TV Press",
+        "verifiedOn": "2026-12-27",
+        "note": "Official announcement of scheduled global streaming debut of this series or season; future actual availability not yet established."
+      }
     },
     {
       "id": "ss-murderbot",
@@ -5811,13 +5860,23 @@
       "status": "Confirmed",
       "src": "Apple TV Press",
       "url": "https://www.apple.com/tv-pr/news/2026/10/apple-tv-announces-the-choir-a-new-comedic-drama-from-ruth-jones-and-james-corden/",
-      "v": "2026-12-05",
+      "v": "2026-12-27",
       "added": "2026-12-05",
       "cast": [
         "Ruth Jones",
         "James Corden"
       ],
-      "legacyPlatform": "Apple TV+"
+      "legacyPlatform": "Apple TV+",
+      "episodeCount": 8,
+      "premiereEvidence": {
+        "scope": "first-us-streaming",
+        "originalDate": "2027",
+        "originalService": "Apple TV",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/10/apple-tv-announces-the-choir-a-new-comedic-drama-from-ruth-jones-and-james-corden/",
+        "sourceName": "Apple TV Press",
+        "verifiedOn": "2026-12-27",
+        "note": "Official announcement of scheduled global streaming debut of this series or season; future actual availability not yet established."
+      }
     },
     {
       "id": "ss-netflix-rabbit-rabbit",

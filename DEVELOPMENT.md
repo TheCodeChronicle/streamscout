@@ -98,3 +98,6 @@ No release dates changed in this batch. No paid services added.
 ## Premiere source review — first batch
 - Official Disney, ABC and National Geographic sources checked. Five schedule-evidence records added; three receive structured first-premiere evidence based on explicit original/season debut announcements. Night Tales Club platform discrepancy retained for review. No dates changed or records removed. Future actual availability not verified.
 - New data/browser/SEO QA and deployment pending.
+
+## Apple TV primary-source premiere review
+- 6 scheduled original premieres corroborated via Apple TV Press; 3 confidence upgrades. Recorded structured evidence and episode counts; preserved dates and records. Future availability and deployment remain unverified.
